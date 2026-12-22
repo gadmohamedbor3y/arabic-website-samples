@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطعم الزيتون - صفحة عربية وإنجليزية سريعة</title>
+<meta name="description" content="نموذج صفحة واحدة بالعربي والإنجليزي لمطعم: منيو بأسعار، حجز ترابيزة على واتساب، مواعيد وعنوان. صفحة نموذجية لعرض التصميم.">
+<meta name="theme-color" content="#8a2f1d">
+<style>
+:root{--ink:#2a1a12;--muted:#7a6558;--clay:#8a2f1d;--clay2:#b8452a;--olive:#4f5d2f;--gold:#c98b2e;--cream:#fff8ee;--card:#fffdfa;--line:#ecdfd0}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75;font-size:17px;overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto;display:block}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 18px}
+header{background:rgba(255,253,250,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.2px}
+.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--clay),var(--gold));display:grid;place-items:center;color:#fff;font-size:18px;font-weight:800}
+.pill{font-size:12px;font-weight:700;color:var(--olive);background:#eef0e2;border:1px solid #dde1c8;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.lang{font:inherit;font-size:13px;font-weight:800;color:var(--clay);background:#fff;border:1px solid #e3d3c2;border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+.lang:active{transform:translateY(1px)}
+.headtools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hero{padding-top:34px;padding-bottom:10px;position:relative}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:260px;background:radial-gradient(120% 100% at 80% 0%,#fde6c8 0%,rgba(253,230,200,0) 62%);z-index:-1}
+.hero h1{font-size:clamp(27px,7.2vw,45px);line-height:1.24;margin:0 0 12px;letter-spacing:-.4px}
+.hero p{margin:0 0 22px;color:var(--muted);font-size:18px;max-width:34em}
+.hero h1,.hero p,.stats span{min-width:0}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 20px;font-size:17px;min-height:52px;max-width:100%;border:0;font-family:inherit;cursor:pointer;text-align:center}
+.btn-wa{background:#25d366;color:#06301a;box-shadow:0 6px 18px rgba(37,211,102,.26)}
+.btn-tel{background:var(--clay);color:#fff;box-shadow:0 6px 18px rgba(138,47,29,.2)}
+.btn:active{transform:translateY(1px)}
+.stats{display:block;margin:24px 0 6px;color:var(--muted);font-size:15px}
+.stats span{display:block;margin:4px 0}
+.stats b{color:var(--ink);font-size:17px}
+.stats em{font-style:normal}
+@media(min-width:640px){.stats{display:flex;gap:26px;flex-wrap:wrap}.stats span{display:inline;margin:0}}
+section{padding-top:32px;padding-bottom:32px}
+h2{font-size:clamp(21px,4.6vw,29px);margin:0 0 6px;letter-spacing:-.3px}
+.sub{margin:0 0 18px;color:var(--muted);font-size:16px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.ico{width:44px;height:44px;border-radius:12px;background:#f8ece0;display:grid;place-items:center;color:var(--clay)}
+.thumb{height:152px;border-radius:14px;overflow:hidden;margin-bottom:12px;background:#f2e6d8}
+.thumb svg{width:100%;height:100%}
+.price{font-weight:800;color:var(--clay);margin-top:8px;font-size:16px}
+.menu{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.menu h3{margin:0 0 4px;font-size:19px;color:var(--clay)}
+.menu .cat{margin:0 0 14px;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.4px}
+.dish{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.dish:last-child{border-bottom:0}
+.dish .n{font-weight:600;min-width:0}
+.dish .d{display:block;font-weight:400;font-size:14px;color:var(--muted);line-height:1.55}
+.dish .p{font-weight:800;color:var(--clay);white-space:nowrap;font-size:15.5px;flex:0 0 auto}
+.about{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.about ul{margin:10px 0 0;padding:0 18px 0 0;color:var(--muted)}
+.about li{margin:7px 0}
+[dir=ltr] .about ul{padding:0 0 0 18px}
+.book{background:linear-gradient(180deg,#fffdfa,#fdf4e9);border:1px solid var(--line);border-radius:20px;padding:22px}
+.row{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:560px){.row.two{grid-template-columns:1fr 1fr}}
+.field{margin:0 0 12px}
+.field label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;max-width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid #e0d2c1;border-radius:12px;background:#fff;color:var(--ink)}
+.field textarea{min-height:76px;resize:vertical}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0}
+footer{background:#3a1d14;color:#f0e0d3;margin-top:20px;padding:26px 0}
+footer a{color:#fff}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;font-size:15px}
+.sample{font-size:13px;color:#c3a795;margin-top:14px;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+.floatwa{position:fixed;inset-inline-start:16px;bottom:16px;max-width:calc(100% - 32px);z-index:9;background:#25d366;color:#06301a;border-radius:999px;padding:13px 18px;font-weight:800;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.22)}.floatwa{transition:opacity .18s ease,transform .18s ease}html.js .floatwa{opacity:0;transform:translateY(10px);pointer-events:none}html.js .floatwa.on{opacity:1;transform:none;pointer-events:auto}
+@media(min-width:900px){.floatwa{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><span class="mark">ز</span><span data-ar="مطعم الزيتون" data-en="Olive Restaurant">مطعم الزيتون</span></div>
+<div class="headtools">
+<span class="pill" data-ar="صفحة نموذجية" data-en="Sample page">صفحة نموذجية</span>
+<button id="langBtn" class="lang" type="button" data-ar="English" data-en="العربية" aria-label="Switch language">English</button>
+</div>
+</div></header>
+
+<main>
+<div class="wrap hero">
+<h1 data-ar="أكل بيتي مصري طازة، من مطبخنا للترابيزة" data-en="Fresh Egyptian home cooking, from our kitchen to your table">أكل بيتي مصري طازة، من مطبخنا للترابيزة</h1>
+<p data-ar="فطار ومشاوي وحلويات بيتي، فرع واحد في وسط البلد، وحجز ترابيزة على واتساب في نص دقيقة بدون تطبيق." data-en="Breakfast, grills and homemade desserts, one branch in Downtown Cairo, and a table booked on WhatsApp in half a minute with no app.">فطار ومشاوي وحلويات بيتي، فرع واحد في وسط البلد، وحجز ترابيزة على واتساب في نص دقيقة بدون تطبيق.</p>
+<div class="cta">
+<a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A%D8%B2%D8%A9" rel="noopener" data-ar="احجز ترابيزة على واتساب" data-en="Book a table on WhatsApp">احجز ترابيزة على واتساب</a>
+<a class="btn btn-tel" href="tel:+201000000000" data-ar="اتصل بالمطعم" data-en="Call the restaurant">اتصل بالمطعم</a>
+</div>
+<div class="stats"><span><b data-ar="٤.٨ من ٥" data-en="4.8 of 5">٤.٨ من ٥</b> <em data-ar="تقييم العملاء" data-en="customer rating">تقييم العملاء</em></span><span><b data-ar="١٢ سنة" data-en="12 years">١٢ سنة</b> <em data-ar="في المطبخ" data-en="in the kitchen">في المطبخ</em></span><span><b data-ar="٤٠+ طبق" data-en="40+ dishes">٤٠+ طبق</b> <em data-ar="في المنيو" data-en="on the menu">في المنيو</em></span></div>
+</div>
+
+<section><div class="wrap">
+<h2 data-ar="المنيو" data-en="The menu">المنيو</h2>
+<p class="sub" data-ar="الأسعار بالجنيه المصري، والمنيو بيتغير كل موسم." data-en="Prices in Egyptian pounds. The menu changes every season.">الأسعار بالجنيه المصري، والمنيو بيتغير كل موسم.</p>
+<div class="grid g3">
+<div class="menu">
+<h3 data-ar="الفطار" data-en="Breakfast">الفطار</h3>
+<div class="cat" data-ar="من ٨ الصبح لـ ١٢ الضهر" data-en="8 am to 12 pm">من ٨ الصبح لـ ١٢ الضهر</div>
+<div class="dish"><span class="n"><span data-ar="فول بالزيت الحار" data-en="Fava beans in chilli oil">فول بالزيت الحار</span><span class="d" data-ar="بالطماطم والشطة والليمون" data-en="With tomato, chilli and lemon">بالطماطم والشطة والليمون</span></span><span class="p" data-ar="٣٥" data-en="35">٣٥</span></div>
+<div class="dish"><span class="n"><span data-ar="طعمية (٤ حبات)" data-en="Falafel (4 pieces)">طعمية (٤ حبات)</span><span class="d" data-ar="مقرمشة ومحضرة في نفس اليوم" data-en="Crisp, made fresh the same morning">مقرمشة ومحضرة في نفس اليوم</span></span><span class="p" data-ar="٢٥" data-en="25">٢٥</span></div>
+<div class="dish"><span class="n"><span data-ar="بيض بالبسطرمة" data-en="Eggs with basturma">بيض بالبسطرمة</span><span class="d" data-ar="في الطاسة على النار" data-en="Cooked in the pan, served hot">في الطاسة على النار</span></span><span class="p" data-ar="٦٥" data-en="65">٦٥</span></div>
+</div>
+<div class="menu">
+<h3 data-ar="المشاوي" data-en="From the grill">المشاوي</h3>
+<div class="cat" data-ar="من ١ الضهر لـ ١٢ بالليل" data-en="1 pm to 12 am">من ١ الضهر لـ ١٢ بالليل</div>
+<div class="dish"><span class="n"><span data-ar="كفتة مشوية" data-en="Grilled kofta">كفتة مشوية</span><span class="d" data-ar="لحمة بلدي مفرومة على الفحم" data-en="Local minced beef, charcoal grilled">لحمة بلدي مفرومة على الفحم</span></span><span class="p" data-ar="١٨٠" data-en="180">١٨٠</span></div>
+<div class="dish"><span class="n"><span data-ar="ريش ضاني" data-en="Lamb chops">ريش ضاني</span><span class="d" data-ar="مع أرز بالشعرية وسلطة" data-en="With rice and salad">مع أرز بالشعرية وسلطة</span></span><span class="p" data-ar="٢٤٠" data-en="240">٢٤٠</span></div>
+<div class="dish"><span class="n"><span data-ar="فراخ مشوية" data-en="Grilled chicken">فراخ مشوية</span><span class="d" data-ar="نص فرخة بالتتبيلة الحارة" data-en="Half chicken, house spice rub">نص فرخة بالتتبيلة الحارة</span></span><span class="p" data-ar="١٥٠" data-en="150">١٥٠</span></div>
+</div>
+<div class="menu">
+<h3 data-ar="الحلويات" data-en="Desserts">الحلويات</h3>
+<div class="cat" data-ar="معملة في المطبخ" data-en="Made in our kitchen">معملة في المطبخ</div>
+<div class="dish"><span class="n"><span data-ar="أم علي" data-en="Om Ali">أم علي</span><span class="d" data-ar="بالمكسرات والقشطة" data-en="With nuts and cream">بالمكسرات والقشطة</span></span><span class="p" data-ar="٥٥" data-en="55">٥٥</span></div>
+<div class="dish"><span class="n"><span data-ar="كنافة بالمانجا" data-en="Mango konafa">كنافة بالمانجا</span><span class="d" data-ar="موسمية في الصيف" data-en="Seasonal, in summer">موسمية في الصيف</span></span><span class="p" data-ar="٦٠" data-en="60">٦٠</span></div>
+<div class="dish"><span class="n"><span data-ar="رز بلبن" data-en="Rice pudding">رز بلبن</span><span class="d" data-ar="بالقرفة" data-en="With cinnamon">بالقرفة</span></span><span class="p" data-ar="٤٠" data-en="40">٤٠</span></div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2 data-ar="ليه الناس بترجع تاني" data-en="Why people come back">ليه الناس بترجع تاني</h2>
+<p class="sub" data-ar="مش بنطبخ على نار عالية وخلاص، بنطبخ كل يوم من الأول." data-en="We do not batch-cook. Everything is made from scratch, every day.">مش بنطبخ على نار عالية وخلاص، بنطبخ كل يوم من الأول.</p>
+<div class="grid g3">
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4v7a3 3 0 0 0 6 0V4M7 11v9"/><path d="M17 4c-1.5 1-2 2.5-2 4 0 1.7 1 2.5 2 3v9"/></svg></div><h3 data-ar="مطبخ مفتوح" data-en="Open kitchen">مطبخ مفتوح</h3><p data-ar="المطبخ باين من الصالة، بتشوف طلبك بيتعمل قدامك." data-en="The kitchen is visible from the room, so you watch your order being made.">المطبخ باين من الصالة، بتشوف طلبك بيتعمل قدامك.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3 data-ar="توصيل ساخن" data-en="Hot delivery">توصيل ساخن</h3><p data-ar="توصيل داخل وسط البلد وجاردن سيتي في أقل من ٤٠ دقيقة." data-en="Delivery across Downtown and Garden City in under 40 minutes.">توصيل داخل وسط البلد وجاردن سيتي في أقل من ٤٠ دقيقة.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M14.5 20c0-2.5 1.1-4.5 2.5-4.5s2.5 2 2.5 4.5"/></svg></div><h3 data-ar="قسم للعائلات" data-en="Family section">قسم للعائلات</h3><p data-ar="دور أول هادي للعائلات، وحجز للمجموعات لحد ٢٠ فرد." data-en="A quiet upstairs floor for families, and group bookings up to 20 people.">دور أول هادي للعائلات، وحجز للمجموعات لحد ٢٠ فرد.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2 data-ar="من المطبخ" data-en="From the kitchen">من المطبخ</h2>
+<div class="grid g3">
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="r1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d9b8"/><stop offset="1" stop-color="#c9762f"/></linearGradient></defs><rect width="300" height="152" fill="url(#r1)"/><ellipse cx="150" cy="130" rx="70" ry="7" fill="#8a4a1e" opacity=".16"/><circle cx="150" cy="72" r="48" fill="#fff" opacity=".94"/><circle cx="150" cy="72" r="36" fill="#f4d3ad"/><circle cx="137" cy="62" r="10" fill="#a8402a" opacity=".85"/><circle cx="163" cy="68" r="8" fill="#4f5d2f" opacity=".8"/><circle cx="145" cy="86" r="9" fill="#c98b2e" opacity=".9"/><circle cx="166" cy="86" r="6" fill="#a8402a" opacity=".7"/></svg></div><h3 data-ar="طبق اليوم" data-en="Dish of the day">طبق اليوم</h3><p data-ar="كل يوم طبق واحد بسعر أقل، بيتكتب على السبورة." data-en="One dish a day at a lower price, written on the board.">كل يوم طبق واحد بسعر أقل، بيتكتب على السبورة.</p><div class="price" data-ar="من ٩٥ جنيه" data-en="from EGP 95">من ٩٥ جنيه</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="r2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f2a1d"/><stop offset="1" stop-color="#8a4a22"/></linearGradient></defs><rect width="300" height="152" fill="url(#r2)"/><rect x="96" y="52" width="108" height="12" rx="6" fill="#f3c27a" opacity=".85"/><rect x="104" y="70" width="92" height="10" rx="5" fill="#e8a95f" opacity=".8"/><rect x="112" y="86" width="76" height="10" rx="5" fill="#f3c27a" opacity=".7"/><path d="M60 118c40-14 140-14 180 0" stroke="#ffb35c" stroke-width="3" fill="none" opacity=".5"/></svg></div><h3 data-ar="المشاوي على الفحم" data-en="Charcoal grill">المشاوي على الفحم</h3><p data-ar="بنشوي على الفحم قدام المحل من ٦ المغرب." data-en="We grill over charcoal outside the door from 6 pm.">بنشوي على الفحم قدام المحل من ٦ المغرب.</p><div class="price" data-ar="من ١٥٠ جنيه" data-en="from EGP 150">من ١٥٠ جنيه</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="r3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe3c0"/><stop offset="1" stop-color="#d9a24a"/></linearGradient></defs><rect width="300" height="152" fill="url(#r3)"/><path d="M100 96h100l-14 26H114z" fill="#fff" opacity=".7"/><circle cx="150" cy="74" r="18" fill="#b8452a" opacity=".5"/><circle cx="132" cy="80" r="11" fill="#b8452a" opacity=".38"/><circle cx="168" cy="80" r="11" fill="#b8452a" opacity=".38"/></svg></div><h3 data-ar="حلويات البيت" data-en="Homemade desserts">حلويات البيت</h3><p data-ar="أم علي وكنافة ورز بلبن، بتتعمل كل يوم بالليل." data-en="Om Ali, konafa and rice pudding, made fresh every evening.">أم علي وكنافة ورز بلبن، بتتعمل كل يوم بالليل.</p><div class="price" data-ar="من ٤٠ جنيه" data-en="from EGP 40">من ٤٠ جنيه</div></div>
+</div>
+</div></section>
+
+<section><div class="wrap"><div class="about">
+<h2 data-ar="عن المطعم" data-en="About us">عن المطعم</h2>
+<p data-ar="مطعم صغير في وسط البلد فتح سنة ٢٠١٤، وبطبخ أكل بيتي بنفس طريقة البيت: مكونات بتتجاب كل يوم الصبح، ومفيش حاجة بتتحفظ للغد." data-en="A small restaurant in Downtown Cairo, open since 2014, cooking home food the way it is cooked at home: fresh ingredients every morning and nothing kept overnight.">مطعم صغير في وسط البلد فتح سنة ٢٠١٤، وبطبخ أكل بيتي بنفس طريقة البيت: مكونات بتتجاب كل يوم الصبح، ومفيش حاجة بتتحفظ للغد.</p>
+<ul>
+<li data-ar="المواعيد: كل يوم من ٨ الصبح لـ ١ بعد نص الليل" data-en="Hours: every day, 8 am to 1 am">المواعيد: كل يوم من ٨ الصبح لـ ١ بعد نص الليل</li>
+<li data-ar="العنوان: ١٢ شارع طلعت حرب، وسط البلد، القاهرة" data-en="Address: 12 Talaat Harb St, Downtown Cairo">العنوان: ١٢ شارع طلعت حرب، وسط البلد، القاهرة</li>
+<li data-ar="حجز للمجموعات والمناسبات لحد ٢٠ فرد" data-en="Group and occasion bookings up to 20 people">حجز للمجموعات والمناسبات لحد ٢٠ فرد</li>
+<li data-ar="الدفع كاش أو فيزا، ومفيش رسوم خدمة" data-en="Cash or card, no service charge">الدفع كاش أو فيزا، ومفيش رسوم خدمة</li>
+</ul>
+</div></div></section>
+
+<section><div class="wrap"><div class="book">
+<h2 data-ar="احجز ترابيزة" data-en="Book a table">احجز ترابيزة</h2>
+<p class="sub" data-ar="اكتب البيانات وهنفتحلك واتساب برسالة الحجز جاهزة، وهنأكدلك في دقايق." data-en="Fill this in and WhatsApp opens with the booking already written. We confirm within minutes.">اكتب البيانات وهنفتحلك واتساب برسالة الحجز جاهزة، وهنأكدلك في دقايق.</p>
+<form id="bookForm">
+<div class="row two">
+<div class="field"><label for="bName" data-ar="الاسم" data-en="Name">الاسم</label><input id="bName" name="name" type="text" data-ph-ar="اكتب اسمك" data-ph-en="Your name" placeholder="اكتب اسمك"></div>
+<div class="field"><label for="bGuests" data-ar="عدد الأفراد" data-en="Guests">عدد الأفراد</label>
+<select id="bGuests" name="guests">
+<option value="2" data-ar="٢ أفراد" data-en="2 guests">٢ أفراد</option>
+<option value="3" data-ar="٣ أفراد" data-en="3 guests">٣ أفراد</option>
+<option value="4" data-ar="٤ أفراد" data-en="4 guests">٤ أفراد</option>
+<option value="6" data-ar="٦ أفراد" data-en="6 guests">٦ أفراد</option>
+<option value="10" data-ar="مجموعة ١٠ أو أكتر" data-en="10 guests or more">مجموعة ١٠ أو أكتر</option>
+</select></div>
+</div>
+<div class="row two">
+<div class="field"><label for="bDate" data-ar="اليوم" data-en="Day">اليوم</label><input id="bDate" name="date" type="date"></div>
+<div class="field"><label for="bTime" data-ar="الساعة" data-en="Time">الساعة</label>
+<select id="bTime" name="time">
+<option value="13:00" data-ar="١ الضهر" data-en="1 pm">١ الضهر</option>
+<option value="15:00" data-ar="٣ العصر" data-en="3 pm">٣ العصر</option>
+<option value="18:00" data-ar="٦ المغرب" data-en="6 pm">٦ المغرب</option>
+<option value="20:00" data-ar="٨ بالليل" data-en="8 pm">٨ بالليل</option>
+<option value="22:00" data-ar="١٠ بالليل" data-en="10 pm">١٠ بالليل</option>
+</select></div>
+</div>
+<div class="field"><label for="bNote" data-ar="ملاحظات" data-en="Notes">ملاحظات</label><textarea id="bNote" name="note" data-ph-ar="مثال: ترابيزة بعيدة عن الباب، أو عيد ميلاد وفي تورتة" data-ph-en="Example: a table away from the door, or a birthday with a cake" placeholder="مثال: ترابيزة بعيدة عن الباب، أو عيد ميلاد وفي تورتة"></textarea></div>
+<button class="btn btn-wa" type="submit" data-ar="ابعت الحجز على واتساب" data-en="Send the booking on WhatsApp">ابعت الحجز على واتساب</button>
+<p class="hint" data-ar="مفيش تسجيل ولا دفع على الصفحة. الحجز بيتأكد على واتساب أو بالتليفون." data-en="No sign-up and no payment on the page. Bookings are confirmed on WhatsApp or by phone.">مفيش تسجيل ولا دفع على الصفحة. الحجز بيتأكد على واتساب أو بالتليفون.</p>
+</form>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="foot">
+<div><strong data-ar="مطعم الزيتون" data-en="Olive Restaurant">مطعم الزيتون</strong><br><span data-ar="وسط البلد، القاهرة" data-en="Downtown Cairo, Egypt">وسط البلد، القاهرة</span></div>
+<div><span data-ar="واتساب:" data-en="WhatsApp:">واتساب:</span> <a href="https://wa.me/201000000000" rel="noopener">0100 000 0000</a></div>
+<div><span data-ar="تليفون:" data-en="Phone:">تليفون:</span> <a href="tel:+201000000000">0100 000 0000</a></div>
+</div>
+<div class="sample" data-ar="دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي لمطعم: منيو بأسعار، حجز على واتساب، اتجاه صحيح للغتين، وتحميل سريع على الموبايل. المطعم والأرقام والأسعار هنا مجرد مثال." data-en="This is a sample one-page site for a restaurant: a priced menu, a WhatsApp booking button, correct direction for both languages and fast loading on a phone. The restaurant, numbers and prices here are examples only.">دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي لمطعم: منيو بأسعار، حجز على واتساب، اتجاه صحيح للغتين، وتحميل سريع على الموبايل. المطعم والأرقام والأسعار هنا مجرد مثال.</div>
+</div></footer>
+
+<a class="floatwa" href="https://wa.me/201000000000" rel="noopener" data-ar="احجز على واتساب" data-en="Book on WhatsApp">احجز على واتساب</a>
+
+<script>
+(function(){
+  var titles={ar:"مطعم الزيتون - صفحة عربية وإنجليزية سريعة",en:"Olive Restaurant - fast Arabic and English one-page site"};
+  var descs={ar:"نموذج صفحة واحدة بالعربي والإنجليزي لمطعم: منيو بأسعار، حجز ترابيزة على واتساب، مواعيد وعنوان. صفحة نموذجية لعرض التصميم.",en:"Sample one-page site in Arabic and English for a restaurant: priced menu, WhatsApp table booking, hours and address. A demo page showing the design."};
+  var lang="ar";
+  function apply(next){
+    lang=next;
+    var doc=document.documentElement;
+    doc.lang=next;
+    doc.dir=(next==="ar")?"rtl":"ltr";
+    document.title=titles[next];
+    var m=document.querySelector('meta[name="description"]');
+    if(m){m.setAttribute("content",descs[next]);}
+    var nodes=document.querySelectorAll("[data-ar][data-en]");
+    for(var i=0;i<nodes.length;i++){nodes[i].textContent=nodes[i].getAttribute("data-"+next);}
+    var phs=document.querySelectorAll("[data-ph-ar][data-ph-en]");
+    for(var j=0;j<phs.length;j++){phs[j].setAttribute("placeholder",phs[j].getAttribute("data-ph-"+next));}
+    var btn=document.getElementById("langBtn");
+    btn.setAttribute("aria-label",(next==="ar")?"Switch to English":"التبديل إلى العربية");
+  }
+  document.getElementById("langBtn").addEventListener("click",function(){apply(lang==="ar"?"en":"ar");});
+  document.getElementById("bookForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=document.getElementById("bName").value.trim();
+    var guests=document.getElementById("bGuests");
+    var guestsText=guests.options[guests.selectedIndex].getAttribute("data-"+lang);
+    var time=document.getElementById("bTime");
+    var timeText=time.options[time.selectedIndex].getAttribute("data-"+lang);
+    var date=document.getElementById("bDate").value;
+    var note=document.getElementById("bNote").value.trim();
+    var lines=(lang==="ar")
+      ?["حجز ترابيزة","الاسم: "+(name||"-"),"عدد الأفراد: "+guestsText,"اليوم: "+(date||"-"),"الساعة: "+timeText,"ملاحظات: "+(note||"-")]
+      :["Table booking","Name: "+(name||"-"),"Guests: "+guestsText,"Day: "+(date||"-"),"Time: "+timeText,"Notes: "+(note||"-")];
+    var url="https://wa.me/201000000000?text="+encodeURIComponent(lines.join("\n"));
+    window.open(url,"_blank","noopener");
+  });
+  var docEl=document.documentElement;
+  docEl.classList.add("js");
+  var fw=document.querySelector(".floatwa");
+  function onScroll(){ if(!fw){return;} if(window.scrollY>420){fw.classList.add("on");}else{fw.classList.remove("on");} }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
