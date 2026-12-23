@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>استوديو حديد - صفحة عربية وإنجليزية سريعة</title>
+<meta name="description" content="نموذج صفحة واحدة بالعربي والإنجليزي لاستوديو تدريب: حصص وأسعار اشتراك، وحجز حصة تجريبية على واتساب. صفحة نموذجية لعرض التصميم.">
+<meta name="theme-color" content="#17181c">
+<style>
+:root{--ink:#2a1a12;--muted:#7a6558;--acc:#8a2f1d;--acc2:#b8452a;--bg:#fff8ee;--card:#fffdfa;--line:#ecdfd0;--tint:#f8ece0;--pill:#eef0e2;--pillink:#4f5d2f;--pillline:#dde1c8;--g1:#8a2f1d;--g2:#c98b2e;--glow:#fde6c8;--foot:#3a1d14;--footink:#f0e0d3;--footmute:#c3a795}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75;font-size:17px;overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto;display:block}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 18px}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.2px}
+.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--g1),var(--g2));display:grid;place-items:center;color:#fff;font-size:18px;font-weight:800}
+.pill{font-size:12px;font-weight:700;color:var(--pillink);background:var(--pill);border:1px solid var(--pillline);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.lang{font:inherit;font-size:13px;font-weight:800;color:var(--acc);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+.lang:active{transform:translateY(1px)}
+.headtools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hero{padding-top:34px;padding-bottom:10px;position:relative}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:260px;background:radial-gradient(120% 100% at 80% 0%,var(--glow) 0%,rgba(255,255,255,0) 62%);z-index:-1}
+.hero h1{font-size:clamp(27px,7.2vw,45px);line-height:1.24;margin:0 0 12px;letter-spacing:-.4px}
+.hero p{margin:0 0 22px;color:var(--muted);font-size:18px;max-width:34em}
+.hero h1,.hero p,.stats span{min-width:0}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 20px;font-size:17px;min-height:52px;max-width:100%;border:0;font-family:inherit;cursor:pointer;text-align:center}
+.btn-wa{background:#25d366;color:#06301a;box-shadow:0 6px 18px rgba(37,211,102,.26)}
+.btn-tel{background:var(--acc);color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.btn:active{transform:translateY(1px)}
+.stats{display:block;margin:24px 0 6px;color:var(--muted);font-size:15px}
+.stats span{display:block;margin:4px 0}
+.stats b{color:var(--ink);font-size:17px}
+.stats em{font-style:normal}
+@media(min-width:640px){.stats{display:flex;gap:26px;flex-wrap:wrap}.stats span{display:inline;margin:0}}
+section{padding-top:32px;padding-bottom:32px}
+h2{font-size:clamp(21px,4.6vw,29px);margin:0 0 6px;letter-spacing:-.3px}
+.sub{margin:0 0 18px;color:var(--muted);font-size:16px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--tint);display:grid;place-items:center;color:var(--acc)}
+.thumb{height:152px;border-radius:14px;overflow:hidden;margin-bottom:12px;background:var(--tint)}
+.thumb svg{width:100%;height:100%}
+.price{font-weight:800;color:var(--acc);margin-top:8px;font-size:16px}
+.menu{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.menu h3{margin:0 0 4px;font-size:19px;color:var(--acc)}
+.menu .cat{margin:0 0 14px;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.4px}
+.dish{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.dish:last-child{border-bottom:0}
+.dish .n{font-weight:600;min-width:0}
+.dish .d{display:block;font-weight:400;font-size:14px;color:var(--muted);line-height:1.55}
+.dish .p{font-weight:800;color:var(--acc);white-space:nowrap;font-size:15.5px;flex:0 0 auto}
+.about{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.about ul{margin:10px 0 0;padding:0 18px 0 0;color:var(--muted)}
+.about li{margin:7px 0}
+[dir=ltr] .about ul{padding:0 0 0 18px}
+.book{background:linear-gradient(180deg,var(--card),var(--bg));border:1px solid var(--line);border-radius:20px;padding:22px}
+.row{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:560px){.row.two{grid-template-columns:1fr 1fr}}
+.field{margin:0 0 12px}
+.field label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;max-width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.field textarea{min-height:76px;resize:vertical}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0}
+footer{background:var(--foot);color:var(--footink);margin-top:20px;padding:26px 0}
+footer a{color:#fff}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;font-size:15px}
+.sample{font-size:13px;color:var(--footmute);margin-top:14px;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+.floatwa{position:fixed;inset-inline-start:16px;bottom:16px;max-width:calc(100% - 32px);z-index:9;background:#25d366;color:#06301a;border-radius:999px;padding:13px 18px;font-weight:800;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.22);transition:opacity .18s ease,transform .18s ease}
+html.js .floatwa{opacity:0;transform:translateY(10px);pointer-events:none}
+html.js .floatwa.on{opacity:1;transform:none;pointer-events:auto}
+@media(min-width:900px){.floatwa{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><span class="mark">ح</span><span data-ar="استوديو حديد" data-en="Hadid Studio">استوديو حديد</span></div>
+<div class="headtools">
+<span class="pill" data-ar="صفحة نموذجية" data-en="Sample page">صفحة نموذجية</span>
+<button id="langBtn" class="lang" type="button" data-ar="English" data-en="العربية" aria-label="Switch language">English</button>
+</div>
+</div></header>
+<main>
+<div class="wrap hero">
+<h1 data-ar="تمرين بجد في ساعة، والنتيجة بتبان في ٦ أسابيع" data-en="An hour of real work, and results you can see in six weeks">تمرين بجد في ساعة، والنتيجة بتبان في ٦ أسابيع</h1>
+<p data-ar="حصص كروس فيت وحديد وكيك بوكسينغ في مجموعات صغيرة، مع مدرب معاك في كل تمرين، وحصة تجريبية مجانية على واتساب بدون تطبيق." data-en="CrossFit, weights and kickboxing in small groups, a coach with you through every set, and a free trial session booked on WhatsApp with no app.">حصص كروس فيت وحديد وكيك بوكسينغ في مجموعات صغيرة، مع مدرب معاك في كل تمرين، وحصة تجريبية مجانية على واتساب بدون تطبيق.</p>
+<div class="cta"><a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AD%D8%B5%D8%A9%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9" rel="noopener" data-ar="احجز حصة تجريبية على واتساب" data-en="Book a free trial on WhatsApp">احجز حصة تجريبية على واتساب</a>
+<a class="btn btn-tel" href="tel:+201000000000" data-ar="اتصل بالاستوديو" data-en="Call the studio">اتصل بالاستوديو</a></div>
+<div class="stats"><span><b data-ar="٦٠٠+" data-en="600+">٦٠٠+</b> <em data-ar="عضو مشترك" data-en="members training">عضو مشترك</em></span><span><b data-ar="٤ مدربين" data-en="4 coaches">٤ مدربين</b> <em data-ar="معتمدين" data-en="certified">معتمدين</em></span><span><b data-ar="٤.٨ من ٥" data-en="4.8 of 5">٤.٨ من ٥</b> <em data-ar="تقييم الأعضاء" data-en="member rating">تقييم الأعضاء</em></span></div>
+</div>
+<section><div class="wrap">
+<h2 data-ar="الاشتراكات والأسعار" data-en="Memberships and prices">الاشتراكات والأسعار</h2>
+<p class="sub" data-ar="الأسعار بالجنيه المصري، والاشتراك بيبدأ من أول يوم تيجي فيه." data-en="Prices in Egyptian pounds, and the membership starts on the first day you come.">الأسعار بالجنيه المصري، والاشتراك بيبدأ من أول يوم تيجي فيه.</p>
+<div class="grid g3">
+<div class="menu">
+<h3 data-ar="الاشتراك الشهري" data-en="Monthly membership">الاشتراك الشهري</h3>
+<div class="cat" data-ar="٨ حصص في الشهر" data-en="8 classes a month">٨ حصص في الشهر</div>
+<div class="dish"><span class="n"><span data-ar="شهر واحد" data-en="One month">شهر واحد</span><span class="d" data-ar="أي حصة في الجدول" data-en="Any class on the timetable">أي حصة في الجدول</span></span><span class="p" data-ar="٩٠٠" data-en="900">٩٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="٣ شهور" data-en="Three months">٣ شهور</span><span class="d" data-ar="توفير ٣٠٠ جنيه" data-en="EGP 300 cheaper">توفير ٣٠٠ جنيه</span></span><span class="p" data-ar="٢٤٠٠" data-en="2,400">٢٤٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="٦ شهور" data-en="Six months">٦ شهور</span><span class="d" data-ar="توفير ١٢٠٠ جنيه" data-en="EGP 1,200 cheaper">توفير ١٢٠٠ جنيه</span></span><span class="p" data-ar="٤٢٠٠" data-en="4,200">٤٢٠٠</span></div>
+</div>
+<div class="menu">
+<h3 data-ar="حصص فردية" data-en="Single classes">حصص فردية</h3>
+<div class="cat" data-ar="من غير اشتراك" data-en="No membership">من غير اشتراك</div>
+<div class="dish"><span class="n"><span data-ar="حصة واحدة" data-en="One class">حصة واحدة</span><span class="d" data-ar="بتتدفع في الاستوديو" data-en="Paid at the studio">بتتدفع في الاستوديو</span></span><span class="p" data-ar="١٣٠" data-en="130">١٣٠</span></div>
+<div class="dish"><span class="n"><span data-ar="١٠ حصص" data-en="10 classes">١٠ حصص</span><span class="d" data-ar="صالحين ٣ شهور" data-en="Valid three months">صالحين ٣ شهور</span></span><span class="p" data-ar="١١٠٠" data-en="1,100">١١٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="تدريب شخصي" data-en="Personal training">تدريب شخصي</span><span class="d" data-ar="ساعة مع مدرب لوحدك" data-en="An hour with a coach alone">ساعة مع مدرب لوحدك</span></span><span class="p" data-ar="٣٥٠" data-en="350">٣٥٠</span></div>
+</div>
+<div class="menu">
+<h3 data-ar="إضافات" data-en="Add-ons">إضافات</h3>
+<div class="cat" data-ar="اختيارية" data-en="Optional">اختيارية</div>
+<div class="dish"><span class="n"><span data-ar="قياس وتقييم بدني" data-en="Body assessment">قياس وتقييم بدني</span><span class="d" data-ar="قياسات ودهون وخطة" data-en="Measurements, body fat and a plan">قياسات ودهون وخطة</span></span><span class="p" data-ar="٢٠٠" data-en="200">٢٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="برنامج تغذية" data-en="Nutrition plan">برنامج تغذية</span><span class="d" data-ar="شهري، متابعة كل أسبوع" data-en="Monthly, checked every week">شهري، متابعة كل أسبوع</span></span><span class="p" data-ar="٦٠٠" data-en="600">٦٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="حصة تجريبية" data-en="Trial session">حصة تجريبية</span><span class="d" data-ar="أول مرة بس" data-en="First visit only">أول مرة بس</span></span><span class="p" data-ar="مجانا" data-en="Free">مجانا</span></div>
+</div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2 data-ar="ليه التمرين هنا بيفرق" data-en="Why training here is different">ليه التمرين هنا بيفرق</h2>
+<p class="sub" data-ar="مجموعات صغيرة، ومتابعة، وجدول واسع يظبط على شغلك." data-en="Small groups, coaching, and a timetable wide enough to fit around work.">مجموعات صغيرة، ومتابعة، وجدول واسع يظبط على شغلك.</p>
+<div class="grid g3">
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v6M12 14l-3 6M12 14l3 6M6 10l6-1 6 1"/></svg></div><h3 data-ar="٦ أفراد في المجموعة" data-en="Six per group">٦ أفراد في المجموعة</h3><p data-ar="مش أكتر من ٦ في الحصة، عشان المدرب يشوف كل واحد." data-en="Never more than six in a class, so the coach sees everyone.">مش أكتر من ٦ في الحصة، عشان المدرب يشوف كل واحد.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3 data-ar="من ٦ الصبح لـ ١١ بالليل" data-en="6 am to 11 pm">من ٦ الصبح لـ ١١ بالليل</h3><p data-ar="جدول حصص من الصبح بدري لحد آخر اليوم." data-en="Classes from early morning to the end of the day.">جدول حصص من الصبح بدري لحد آخر اليوم.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M6 8v8M18 8v8"/></svg></div><h3 data-ar="أجهزة وأوزان كاملة" data-en="Full kit">أجهزة وأوزان كاملة</h3><p data-ar="بارات وأوزان حرة وأجهزة، وكارديو على السطح." data-en="Bars, free weights, machines and cardio on the roof.">بارات وأوزان حرة وأجهزة، وكارديو على السطح.</p></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2 data-ar="أنواع الحصص" data-en="The classes">أنواع الحصص</h2>
+<p class="sub" data-ar="الأسعار شهريا، وكل حصة ٥٥ دقيقة." data-en="Prices per month, and every class runs 55 minutes.">الأسعار شهريا، وكل حصة ٥٥ دقيقة.</p>
+<div class="grid g3">
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="#1f2a18" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8f2a"/><stop offset="1" stop-color="#1f2a18"/></linearGradient></defs><rect width="300" height="152" fill="#1f2a18"/><path d="M60 96h180" stroke="#b6f24a" stroke-width="10" stroke-linecap="round"/><circle cx="60" cy="96" r="18" fill="#b6f24a"/><circle cx="240" cy="96" r="18" fill="#b6f24a"/><rect x="140" y="66" width="20" height="60" rx="8" fill="#2c3a22"/></svg></div><h3 data-ar="كروس فيت" data-en="CrossFit">كروس فيت</h3><p data-ar="تمارين وظيفية بمجموعة، وكل يوم تمرين مختلف." data-en="Functional work in a group, a different session every day.">تمارين وظيفية بمجموعة، وكل يوم تمرين مختلف.</p><div class="price" data-ar="من ٩٠٠ شهريا" data-en="from EGP 900 a month">من ٩٠٠ شهريا</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="#232a20" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ea52f"/><stop offset="1" stop-color="#232a20"/></linearGradient></defs><rect width="300" height="152" fill="#232a20"/><rect x="86" y="66" width="128" height="12" rx="6" fill="#c9d6bd" opacity=".8"/><rect x="70" y="48" width="22" height="48" rx="6" fill="#b6f24a"/><rect x="208" y="48" width="22" height="48" rx="6" fill="#b6f24a"/><rect x="120" y="100" width="60" height="30" rx="8" fill="#2f3a26"/></svg></div><h3 data-ar="حديد ووزن" data-en="Weights">حديد ووزن</h3><p data-ar="برنامج قوة ٤ أيام في الأسبوع مع مدرب." data-en="A four-day strength programme with a coach.">برنامج قوة ٤ أيام في الأسبوع مع مدرب.</p><div class="price" data-ar="من ٧٠٠ شهريا" data-en="from EGP 700 a month">من ٧٠٠ شهريا</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="#1a1f16" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fbf33"/><stop offset="1" stop-color="#1a1f16"/></linearGradient></defs><rect width="300" height="152" fill="#1a1f16"/><circle cx="150" cy="76" r="34" fill="#b6f24a" opacity=".18"/><path d="M128 104l44-56" stroke="#b6f24a" stroke-width="8" stroke-linecap="round"/><circle cx="122" cy="112" r="14" fill="#e8f5d8" opacity=".9"/></svg></div><h3 data-ar="كيك بوكسينغ" data-en="Kickboxing">كيك بوكسينغ</h3><p data-ar="حصص مسائية للتفريغ واللياقة، للمبتدئين." data-en="Evening classes for fitness and stress, beginners welcome.">حصص مسائية للتفريغ واللياقة، للمبتدئين.</p><div class="price" data-ar="من ١٠٠٠ شهريا" data-en="from EGP 1,000 a month">من ١٠٠٠ شهريا</div></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="about">
+<h2 data-ar="عن الاستوديو" data-en="About the studio">عن الاستوديو</h2>
+<p data-ar="استوديو ٣٢٠ متر في المهندسين، فتح سنة ٢٠١٨، وبيدرب فيه ٤ مدربين معتمدين من الاتحاد المصري لللياقة. مفيش عقود طويلة ولا رسوم تسجيل." data-en="A 320 square metre studio in Mohandessin, open since 2018, with four coaches certified by the Egyptian fitness federation. No long contracts and no joining fee.">استوديو ٣٢٠ متر في المهندسين، فتح سنة ٢٠١٨، وبيدرب فيه ٤ مدربين معتمدين من الاتحاد المصري لللياقة. مفيش عقود طويلة ولا رسوم تسجيل.</p>
+<ul>
+<li data-ar="المواعيد: كل يوم من ٦ الصبح لـ ١١ بالليل" data-en="Hours: every day, 6 am to 11 pm">المواعيد: كل يوم من ٦ الصبح لـ ١١ بالليل</li>
+<li data-ar="العنوان: ٩ شارع جامعة الدول، المهندسين، الجيزة" data-en="Address: 9 Gameat El Dewal St, Mohandessin, Giza">العنوان: ٩ شارع جامعة الدول، المهندسين، الجيزة</li>
+<li data-ar="غرف تغيير ودشات وخزائن مجانية" data-en="Changing rooms, showers and free lockers">غرف تغيير ودشات وخزائن مجانية</li>
+<li data-ar="الدفع كاش أو فيزا أو محفظة موبايل" data-en="Cash, card or mobile wallet">الدفع كاش أو فيزا أو محفظة موبايل</li>
+</ul>
+</div></div></section>
+<section><div class="wrap"><div class="book">
+<h2 data-ar="احجز حصة تجريبية" data-en="Book a trial session">احجز حصة تجريبية</h2>
+<p class="sub" data-ar="اكتب البيانات وهنفتحلك واتساب برسالة الحجز جاهزة، وهنأكدلك الحصة في دقايق." data-en="Fill this in and WhatsApp opens with the booking already written. We confirm the class within minutes.">اكتب البيانات وهنفتحلك واتساب برسالة الحجز جاهزة، وهنأكدلك الحصة في دقايق.</p>
+<form id="bookForm">
+<div class="row two">
+<div class="field"><label for="bName" data-ar="الاسم" data-en="Name">الاسم</label>
+<input id="bName" name="bName" data-lar="الاسم" data-len="Name" type="text" data-ph-ar="اكتب اسمك" data-ph-en="Your name" placeholder="اكتب اسمك"></div>
+<div class="field"><label for="bClass" data-ar="الحصة" data-en="Class">الحصة</label>
+<select id="bClass" name="bClass" data-lar="الحصة" data-len="Class"><option value="cross" data-ar="كروس فيت" data-en="CrossFit">كروس فيت</option><option value="weights" data-ar="حديد ووزن" data-en="Weights">حديد ووزن</option><option value="kick" data-ar="كيك بوكسينغ" data-en="Kickboxing">كيك بوكسينغ</option><option value="pt" data-ar="تدريب شخصي" data-en="Personal training">تدريب شخصي</option><option value="tour" data-ar="عايز أشوف المكان الأول" data-en="Just a tour first">عايز أشوف المكان الأول</option></select></div>
+</div>
+<div class="row two">
+<div class="field"><label for="bDate" data-ar="اليوم" data-en="Day">اليوم</label>
+<input id="bDate" name="bDate" data-lar="اليوم" data-len="Day" type="date" data-ph-ar="" data-ph-en="" placeholder=""></div>
+<div class="field"><label for="bTime" data-ar="الساعة" data-en="Time">الساعة</label>
+<select id="bTime" name="bTime" data-lar="الساعة" data-len="Time"><option value="7" data-ar="٧ الصبح" data-en="7 am">٧ الصبح</option><option value="10" data-ar="١٠ الصبح" data-en="10 am">١٠ الصبح</option><option value="17" data-ar="٥ العصر" data-en="5 pm">٥ العصر</option><option value="19" data-ar="٧ بالليل" data-en="7 pm">٧ بالليل</option><option value="21" data-ar="٩ بالليل" data-en="9 pm">٩ بالليل</option></select></div>
+</div>
+<div class="row two">
+<div class="field"><label for="bNote" data-ar="ملاحظات" data-en="Notes">ملاحظات</label>
+<textarea id="bNote" name="bNote" data-lar="ملاحظات" data-len="Notes" data-ph-ar="مثال: أول مرة أتمرن، وعندي إصابة قديمة في الركبة" data-ph-en="Example: first time training, old knee injury" placeholder="مثال: أول مرة أتمرن، وعندي إصابة قديمة في الركبة"></textarea></div>
+</div>
+<button class="btn btn-wa" type="submit" data-ar="ابعت الحجز على واتساب" data-en="Send the booking on WhatsApp">ابعت الحجز على واتساب</button>
+<p class="hint" data-ar="مفيش تسجيل ولا دفع على الصفحة. الحصة التجريبية مجانية وأول مرة بس." data-en="No sign-up and no payment on the page. The trial session is free and for a first visit only.">مفيش تسجيل ولا دفع على الصفحة. الحصة التجريبية مجانية وأول مرة بس.</p>
+</form>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot">
+<div><strong data-ar="استوديو حديد" data-en="Hadid Studio">استوديو حديد</strong><br><span data-ar="المهندسين، الجيزة" data-en="Mohandessin, Giza">المهندسين، الجيزة</span></div>
+<div><span data-ar="واتساب:" data-en="WhatsApp:">واتساب:</span> <a href="https://wa.me/201000000000" rel="noopener">0100 000 0000</a></div>
+<div><span data-ar="تليفون:" data-en="Phone:">تليفون:</span> <a href="tel:+201000000000">0100 000 0000</a></div>
+</div>
+<div class="sample" data-ar="دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي لاستوديو تدريب: حصص وأسعار اشتراك، حجز على واتساب، اتجاه صحيح للغتين، وتحميل سريع على الموبايل. الاستوديو والأرقام والأسعار هنا مجرد مثال." data-en="This is a sample one-page site for a fitness studio: classes, membership prices, a WhatsApp booking form, correct direction for both languages and fast loading on a phone. The studio, numbers and prices here are examples only.">دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي لاستوديو تدريب: حصص وأسعار اشتراك، حجز على واتساب، اتجاه صحيح للغتين، وتحميل سريع على الموبايل. الاستوديو والأرقام والأسعار هنا مجرد مثال.</div>
+</div></footer>
+<a class="floatwa" href="https://wa.me/201000000000" rel="noopener" data-ar="احجز حصة تجريبية" data-en="Book a trial">احجز حصة تجريبية</a>
+<script>
+(function(){
+  var titles={ar:استوديو حديد - صفحة عربية وإنجليزية سريعة,en:Hadid Studio - fast Arabic and English one-page site};
+  var descs={ar:نموذج صفحة واحدة بالعربي والإنجليزي لاستوديو تدريب: حصص وأسعار اشتراك، وحجز حصة تجريبية على واتساب. صفحة نموذجية لعرض التصميم.,en:Sample one-page site in Arabic and English for a fitness studio: classes, membership prices and a WhatsApp trial booking. A demo page showing the design.};
+  var msg={ar:%D8%AD%D8%AC%D8%B2%20%D8%AD%D8%B5%D8%A9%20%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%D9%8A%D9%88%20%D8%AD%D8%AF%D9%8A%D8%AF,en:Trial%20session%20at%20Hadid%20Studio};
+  var lang="ar";
+  function apply(next){
+    lang=next;
+    var doc=document.documentElement;
+    doc.lang=next;
+    doc.dir=(next==="ar")?"rtl":"ltr";
+    document.title=titles[next];
+    var m=document.querySelector('meta[name="description"]');
+    if(m){m.setAttribute("content",descs[next]);}
+    var nodes=document.querySelectorAll("[data-ar][data-en]");
+    for(var i=0;i<nodes.length;i++){nodes[i].textContent=nodes[i].getAttribute("data-"+next);}
+    var phs=document.querySelectorAll("[data-ph-ar][data-ph-en]");
+    for(var j=0;j<phs.length;j++){phs[j].setAttribute("placeholder",phs[j].getAttribute("data-ph-"+next));}
+    var btn=document.getElementById("langBtn");
+    btn.setAttribute("aria-label",(next==="ar")?"Switch to English":"التبديل إلى العربية");
+  }
+  document.getElementById("langBtn").addEventListener("click",function(){apply(lang==="ar"?"en":"ar");});
+  document.getElementById("bookForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var lines=[msg[lang]];
+    var els=document.querySelectorAll("#bookForm [data-lar]");
+    for(var i=0;i<els.length;i++){
+      var el=els[i],v="";
+      if(el.tagName==="SELECT"){var o=el.options[el.selectedIndex];v=o.getAttribute("data-"+lang)||o.textContent;}
+      else{v=(el.value||"").trim();}
+      lines.push(el.getAttribute("data-l"+lang)+": "+(v||"-"));
+    }
+    var url="https://wa.me/201000000000?text="+encodeURIComponent(lines.join("\n"));
+    window.open(url,"_blank","noopener");
+  });
+  document.documentElement.classList.add("js");
+  var fw=document.querySelector(".floatwa");
+  function onScroll(){if(!fw){return;}if(window.scrollY>420){fw.classList.add("on");}else{fw.classList.remove("on");}}
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
