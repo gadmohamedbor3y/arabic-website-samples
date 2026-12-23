@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة النيل للأسنان - صفحة عربية وإنجليزية سريعة</title>
+<meta name="description" content="نموذج صفحة واحدة بالعربي والإنجليزي لعيادة أسنان: خدمات بأسعار، حجز كشف على واتساب، مواعيد وعنوان. صفحة نموذجية لعرض التصميم.">
+<meta name="theme-color" content="#0d6b73">
+<style>
+:root{--ink:#2a1a12;--muted:#7a6558;--acc:#8a2f1d;--acc2:#b8452a;--bg:#fff8ee;--card:#fffdfa;--line:#ecdfd0;--tint:#f8ece0;--pill:#eef0e2;--pillink:#4f5d2f;--pillline:#dde1c8;--g1:#8a2f1d;--g2:#c98b2e;--glow:#fde6c8;--foot:#3a1d14;--footink:#f0e0d3;--footmute:#c3a795}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75;font-size:17px;overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto;display:block}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 18px}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.2px}
+.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--g1),var(--g2));display:grid;place-items:center;color:#fff;font-size:18px;font-weight:800}
+.pill{font-size:12px;font-weight:700;color:var(--pillink);background:var(--pill);border:1px solid var(--pillline);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.lang{font:inherit;font-size:13px;font-weight:800;color:var(--acc);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+.lang:active{transform:translateY(1px)}
+.headtools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hero{padding-top:34px;padding-bottom:10px;position:relative}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:260px;background:radial-gradient(120% 100% at 80% 0%,var(--glow) 0%,rgba(255,255,255,0) 62%);z-index:-1}
+.hero h1{font-size:clamp(27px,7.2vw,45px);line-height:1.24;margin:0 0 12px;letter-spacing:-.4px}
+.hero p{margin:0 0 22px;color:var(--muted);font-size:18px;max-width:34em}
+.hero h1,.hero p,.stats span{min-width:0}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 20px;font-size:17px;min-height:52px;max-width:100%;border:0;font-family:inherit;cursor:pointer;text-align:center}
+.btn-wa{background:#25d366;color:#06301a;box-shadow:0 6px 18px rgba(37,211,102,.26)}
+.btn-tel{background:var(--acc);color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.btn:active{transform:translateY(1px)}
+.stats{display:block;margin:24px 0 6px;color:var(--muted);font-size:15px}
+.stats span{display:block;margin:4px 0}
+.stats b{color:var(--ink);font-size:17px}
+.stats em{font-style:normal}
+@media(min-width:640px){.stats{display:flex;gap:26px;flex-wrap:wrap}.stats span{display:inline;margin:0}}
+section{padding-top:32px;padding-bottom:32px}
+h2{font-size:clamp(21px,4.6vw,29px);margin:0 0 6px;letter-spacing:-.3px}
+.sub{margin:0 0 18px;color:var(--muted);font-size:16px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--tint);display:grid;place-items:center;color:var(--acc)}
+.thumb{height:152px;border-radius:14px;overflow:hidden;margin-bottom:12px;background:var(--tint)}
+.thumb svg{width:100%;height:100%}
+.price{font-weight:800;color:var(--acc);margin-top:8px;font-size:16px}
+.menu{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.menu h3{margin:0 0 4px;font-size:19px;color:var(--acc)}
+.menu .cat{margin:0 0 14px;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.4px}
+.dish{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.dish:last-child{border-bottom:0}
+.dish .n{font-weight:600;min-width:0}
+.dish .d{display:block;font-weight:400;font-size:14px;color:var(--muted);line-height:1.55}
+.dish .p{font-weight:800;color:var(--acc);white-space:nowrap;font-size:15.5px;flex:0 0 auto}
+.about{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.about ul{margin:10px 0 0;padding:0 18px 0 0;color:var(--muted)}
+.about li{margin:7px 0}
+[dir=ltr] .about ul{padding:0 0 0 18px}
+.book{background:linear-gradient(180deg,var(--card),var(--bg));border:1px solid var(--line);border-radius:20px;padding:22px}
+.row{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:560px){.row.two{grid-template-columns:1fr 1fr}}
+.field{margin:0 0 12px}
+.field label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;max-width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.field textarea{min-height:76px;resize:vertical}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0}
+footer{background:var(--foot);color:var(--footink);margin-top:20px;padding:26px 0}
+footer a{color:#fff}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;font-size:15px}
+.sample{font-size:13px;color:var(--footmute);margin-top:14px;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+.floatwa{position:fixed;inset-inline-start:16px;bottom:16px;max-width:calc(100% - 32px);z-index:9;background:#25d366;color:#06301a;border-radius:999px;padding:13px 18px;font-weight:800;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.22);transition:opacity .18s ease,transform .18s ease}
+html.js .floatwa{opacity:0;transform:translateY(10px);pointer-events:none}
+html.js .floatwa.on{opacity:1;transform:none;pointer-events:auto}
+@media(min-width:900px){.floatwa{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><span class="mark">ن</span><span data-ar="عيادة النيل للأسنان" data-en="Nile Dental Clinic">عيادة النيل للأسنان</span></div>
+<div class="headtools">
+<span class="pill" data-ar="صفحة نموذجية" data-en="Sample page">صفحة نموذجية</span>
+<button id="langBtn" class="lang" type="button" data-ar="English" data-en="العربية" aria-label="Switch language">English</button>
+</div>
+</div></header>
+<main>
+<div class="wrap hero">
+<h1 data-ar="عيادة أسنان كاملة في مدينة نصر، والكشف في نفس اليوم" data-en="A full dental clinic in Nasr City, with same-day appointments">عيادة أسنان كاملة في مدينة نصر، والكشف في نفس اليوم</h1>
+<p data-ar="كشف وتشخيص وأشعة وعلاج وتقويم في مكان واحد، بمواعيد محددة من غير انتظار، وحجز على واتساب في نص دقيقة بدون تطبيق." data-en="Check-up, X-rays, treatment and braces under one roof, on a fixed appointment with no waiting, booked on WhatsApp in half a minute with no app.">كشف وتشخيص وأشعة وعلاج وتقويم في مكان واحد، بمواعيد محددة من غير انتظار، وحجز على واتساب في نص دقيقة بدون تطبيق.</p>
+<div class="cta"><a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81" rel="noopener" data-ar="احجز كشف على واتساب" data-en="Book a check-up on WhatsApp">احجز كشف على واتساب</a>
+<a class="btn btn-tel" href="tel:+201000000000" data-ar="اتصل بالعيادة" data-en="Call the clinic">اتصل بالعيادة</a></div>
+<div class="stats"><span><b data-ar="٤.٩ من ٥" data-en="4.9 of 5">٤.٩ من ٥</b> <em data-ar="تقييم المرضى" data-en="patient rating">تقييم المرضى</em></span><span><b data-ar="١٥ سنة" data-en="15 years">١٥ سنة</b> <em data-ar="في خدمة المرضى" data-en="treating patients">في خدمة المرضى</em></span><span><b data-ar="٨٠٠٠+" data-en="8,000+">٨٠٠٠+</b> <em data-ar="حالة تمت" data-en="cases completed">حالة تمت</em></span></div>
+</div>
+<section><div class="wrap">
+<h2 data-ar="الخدمات والأسعار" data-en="Services and prices">الخدمات والأسعار</h2>
+<p class="sub" data-ar="الأسعار بالجنيه المصري، وبتتحدد بعد الكشف والخطة المكتوبة." data-en="Prices in Egyptian pounds, confirmed after the check-up and the written plan.">الأسعار بالجنيه المصري، وبتتحدد بعد الكشف والخطة المكتوبة.</p>
+<div class="grid g3">
+<div class="menu">
+<h3 data-ar="الكشف والتشخيص" data-en="Check-up and diagnosis">الكشف والتشخيص</h3>
+<div class="cat" data-ar="جلسة ٣٠ دقيقة" data-en="30 minute visit">جلسة ٣٠ دقيقة</div>
+<div class="dish"><span class="n"><span data-ar="كشف واستشارة" data-en="Check-up and consultation">كشف واستشارة</span><span class="d" data-ar="مع دكتور أسنان عام" data-en="With a general dentist">مع دكتور أسنان عام</span></span><span class="p" data-ar="٢٠٠" data-en="200">٢٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="أشعة بانوراما" data-en="Panoramic X-ray">أشعة بانوراما</span><span class="d" data-ar="صورة كاملة للفكين في نفس الزيارة" data-en="Full jaw image, same visit">صورة كاملة للفكين في نفس الزيارة</span></span><span class="p" data-ar="٣٥٠" data-en="350">٣٥٠</span></div>
+<div class="dish"><span class="n"><span data-ar="خطة علاج مكتوبة" data-en="Written treatment plan">خطة علاج مكتوبة</span><span class="d" data-ar="بالمراحل والتكلفة قبل ما تبدأ" data-en="Stages and cost before you start">بالمراحل والتكلفة قبل ما تبدأ</span></span><span class="p" data-ar="مجانا" data-en="Free">مجانا</span></div>
+</div>
+<div class="menu">
+<h3 data-ar="العلاج" data-en="Treatment">العلاج</h3>
+<div class="cat" data-ar="بتخدير موضعي" data-en="Under local anaesthetic">بتخدير موضعي</div>
+<div class="dish"><span class="n"><span data-ar="حشو تجميلي" data-en="Tooth-coloured filling">حشو تجميلي</span><span class="d" data-ar="لون السن نفسه، بيدوم سنين" data-en="Matches the tooth, lasts years">لون السن نفسه، بيدوم سنين</span></span><span class="p" data-ar="٧٥٠" data-en="750">٧٥٠</span></div>
+<div class="dish"><span class="n"><span data-ar="علاج عصب" data-en="Root canal">علاج عصب</span><span class="d" data-ar="جلسة واحدة في أغلب الحالات" data-en="Usually a single session">جلسة واحدة في أغلب الحالات</span></span><span class="p" data-ar="١٢٠٠" data-en="1,200">١٢٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="خلع ضرس عقل" data-en="Wisdom tooth removal">خلع ضرس عقل</span><span class="d" data-ar="جراحي لو الحالة محتاجة" data-en="Surgical when needed">جراحي لو الحالة محتاجة</span></span><span class="p" data-ar="١٥٠٠" data-en="1,500">١٥٠٠</span></div>
+</div>
+<div class="menu">
+<h3 data-ar="التجميل والتقويم" data-en="Cosmetic and braces">التجميل والتقويم</h3>
+<div class="cat" data-ar="بالمواعيد" data-en="By appointment">بالمواعيد</div>
+<div class="dish"><span class="n"><span data-ar="تنظيف الجير" data-en="Scale and polish">تنظيف الجير</span><span class="d" data-ar="وتلميع وفلوريد في نفس الجلسة" data-en="Polish and fluoride in one visit">وتلميع وفلوريد في نفس الجلسة</span></span><span class="p" data-ar="٦٠٠" data-en="600">٦٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="تبييض بالليزر" data-en="Laser whitening">تبييض بالليزر</span><span class="d" data-ar="جلسة واحدة، والنتيجة بتظهر فورا" data-en="One session, result straight away">جلسة واحدة، والنتيجة بتظهر فورا</span></span><span class="p" data-ar="٢٥٠٠" data-en="2,500">٢٥٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="تقويم شفاف" data-en="Clear aligners">تقويم شفاف</span><span class="d" data-ar="الخطة الكاملة، من" data-en="Full plan, from">الخطة الكاملة، من</span></span><span class="p" data-ar="١٢٠٠٠" data-en="12,000">١٢٠٠٠</span></div>
+</div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2 data-ar="ليه الناس بتجيب أهلها هنا" data-en="Why families come back">ليه الناس بتجيب أهلها هنا</h2>
+<p class="sub" data-ar="عيادة واحدة لكل الأسرة، وكل حاجة بتتشرح قبل ما تتعمل." data-en="One clinic for the whole family, and everything explained before it is done.">عيادة واحدة لكل الأسرة، وكل حاجة بتتشرح قبل ما تتعمل.</p>
+<div class="grid g3">
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c3 0 5 2 5 5 0 4-2 5-2 8 0 3-1 5-3 5s-3-2-3-5c0-3-2-4-2-8 0-3 2-5 5-5z"/></svg></div><h3 data-ar="أسنان في يوم واحد" data-en="Same-day dentistry">أسنان في يوم واحد</h3><p data-ar="الحشو والتنظيف والخلع البسيط بيتعملوا في نفس الزيارة." data-en="Fillings, cleaning and simple extractions in the same visit.">الحشو والتنظيف والخلع البسيط بيتعملوا في نفس الزيارة.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-6h6v6"/></svg></div><h3 data-ar="تعقيم بأجهزة أوتوكلاف" data-en="Autoclave sterilisation">تعقيم بأجهزة أوتوكلاف</h3><p data-ar="كل الأدوات بتتعقم في أوتوكلاف، والشنطة بتتفتح قدامك." data-en="Every instrument is autoclaved, and the sealed pouch is opened in front of you.">كل الأدوات بتتعقم في أوتوكلاف، والشنطة بتتفتح قدامك.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h12"/></svg></div><h3 data-ar="تقسيط على ٦ شهور" data-en="Six-month instalments">تقسيط على ٦ شهور</h3><p data-ar="لأي علاج فوق ٥٠٠٠ جنيه، من غير فوايد." data-en="On any treatment over EGP 5,000, with no interest.">لأي علاج فوق ٥٠٠٠ جنيه، من غير فوايد.</p></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2 data-ar="خدمات بتطلب أكتر" data-en="Most requested">خدمات بتطلب أكتر</h2>
+<p class="sub" data-ar="الأسعار من، والتفاصيل بتتحدد بعد الكشف." data-en="Prices are starting points, confirmed after the check-up.">الأسعار من، والتفاصيل بتتحدد بعد الكشف.</p>
+<div class="grid g3">
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="#0b4f56" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2aa7a0"/><stop offset="1" stop-color="#0b4f56"/></linearGradient></defs><rect width="300" height="152" fill="url(##0b4f56)"/><rect width="300" height="152" fill="url(#0b4f56)"/><circle cx="150" cy="76" r="44" fill="#ffffff" opacity=".16"/><path d="M126 100V62c0-14 10-24 24-24s24 10 24 24v38z" fill="#e9f7f6" opacity=".92"/><rect x="140" y="52" width="20" height="34" rx="8" fill="#0d6b73"/><circle cx="150" cy="96" r="6" fill="#25d366"/></svg></div><h3 data-ar="زراعة أسنان" data-en="Dental implants">زراعة أسنان</h3><p data-ar="زرعة سويسرية وتاج زيركونيوم، بضمان ١٠ سنين." data-en="Swiss implant and zirconia crown, ten-year guarantee.">زرعة سويسرية وتاج زيركونيوم، بضمان ١٠ سنين.</p><div class="price" data-ar="من ٩٠٠٠ جنيه" data-en="from EGP 9,000">من ٩٠٠٠ جنيه</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="#0e7f77" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fd8cf"/><stop offset="1" stop-color="#0e7f77"/></linearGradient></defs><rect width="300" height="152" fill="url(##0e7f77)"/><rect width="300" height="152" fill="url(#0e7f77)"/><circle cx="118" cy="72" r="26" fill="#fff" opacity=".9"/><circle cx="182" cy="72" r="26" fill="#fff" opacity=".9"/><rect x="132" y="88" width="36" height="10" rx="5" fill="#0d6b73" opacity=".5"/></svg></div><h3 data-ar="أسنان أطفال" data-en="Children’s dentistry">أسنان أطفال</h3><p data-ar="دكتور مخصوص للأطفال، وهدية بعد كل زيارة." data-en="A dentist who works with children, and a small gift after each visit.">دكتور مخصوص للأطفال، وهدية بعد كل زيارة.</p><div class="price" data-ar="من ٤٠٠ جنيه" data-en="from EGP 400">من ٤٠٠ جنيه</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="#083f45" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12878a"/><stop offset="1" stop-color="#083f45"/></linearGradient></defs><rect width="300" height="152" fill="url(##083f45)"/><rect width="300" height="152" fill="url(#083f45)"/><path d="M150 34v84M108 76h84" stroke="#9fe8e0" stroke-width="12" stroke-linecap="round" opacity=".85"/></svg></div><h3 data-ar="طوارئ الأسنان" data-en="Dental emergency">طوارئ الأسنان</h3><p data-ar="وجع شديد أو سن مكسور: بنستقبلك في نفس اليوم." data-en="Severe pain or a broken tooth: seen the same day.">وجع شديد أو سن مكسور: بنستقبلك في نفس اليوم.</p><div class="price" data-ar="كشف ٢٥٠ جنيه" data-en="EGP 250 visit">كشف ٢٥٠ جنيه</div></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="about">
+<h2 data-ar="عن العيادة" data-en="About the clinic">عن العيادة</h2>
+<p data-ar="عيادة في مدينة نصر شغالة من ٢٠٠٩، فيها دكاترة في العلاج العام والتقويم والجراحة، وبتستقبل كل الأعمار من أول سنة." data-en="A clinic in Nasr City, open since 2009, with dentists in general treatment, orthodontics and surgery, seeing every age from one year up.">عيادة في مدينة نصر شغالة من ٢٠٠٩، فيها دكاترة في العلاج العام والتقويم والجراحة، وبتستقبل كل الأعمار من أول سنة.</p>
+<ul>
+<li data-ar="المواعيد: السبت للخميس من ١٠ الصبح لـ ٩ بالليل" data-en="Hours: Saturday to Thursday, 10 am to 9 pm">المواعيد: السبت للخميس من ١٠ الصبح لـ ٩ بالليل</li>
+<li data-ar="العنوان: ٤٢ شارع عباس العقاد، مدينة نصر، القاهرة" data-en="Address: 42 Abbas El Akkad St, Nasr City, Cairo">العنوان: ٤٢ شارع عباس العقاد، مدينة نصر، القاهرة</li>
+<li data-ar="الدفع كاش أو فيزا، وتقسيط على ٦ شهور" data-en="Cash or card, with six-month instalments">الدفع كاش أو فيزا، وتقسيط على ٦ شهور</li>
+<li data-ar="موقف سيارات في الشارع الجانبي، والعيادة في الدور الأول" data-en="Parking on the side street, clinic on the first floor">موقف سيارات في الشارع الجانبي، والعيادة في الدور الأول</li>
+</ul>
+</div></div></section>
+<section><div class="wrap"><div class="book">
+<h2 data-ar="احجز ميعاد" data-en="Book an appointment">احجز ميعاد</h2>
+<p class="sub" data-ar="اكتب البيانات وهنفتحلك واتساب برسالة الحجز جاهزة، وهنأكدلك الميعاد في دقايق." data-en="Fill this in and WhatsApp opens with the booking already written. We confirm the time within minutes.">اكتب البيانات وهنفتحلك واتساب برسالة الحجز جاهزة، وهنأكدلك الميعاد في دقايق.</p>
+<form id="bookForm">
+<div class="row two">
+<div class="field"><label for="bName" data-ar="الاسم" data-en="Name">الاسم</label>
+<input id="bName" name="bName" data-lar="الاسم" data-len="Name" type="text" data-ph-ar="اكتب اسمك" data-ph-en="Your name" placeholder="اكتب اسمك"></div>
+<div class="field"><label for="bService" data-ar="الخدمة" data-en="Service">الخدمة</label>
+<select id="bService" name="bService" data-lar="الخدمة" data-len="Service"><option value="check" data-ar="كشف واستشارة" data-en="Check-up">كشف واستشارة</option><option value="clean" data-ar="تنظيف الجير" data-en="Scale and polish">تنظيف الجير</option><option value="filling" data-ar="حشو" data-en="Filling">حشو</option><option value="root" data-ar="علاج عصب" data-en="Root canal">علاج عصب</option><option value="braces" data-ar="تقويم" data-en="Braces">تقويم</option><option value="other" data-ar="حاجة تانية" data-en="Something else">حاجة تانية</option></select></div>
+</div>
+<div class="row two">
+<div class="field"><label for="bDate" data-ar="اليوم" data-en="Day">اليوم</label>
+<input id="bDate" name="bDate" data-lar="اليوم" data-len="Day" type="date" data-ph-ar="" data-ph-en="" placeholder=""></div>
+<div class="field"><label for="bTime" data-ar="الساعة" data-en="Time">الساعة</label>
+<select id="bTime" name="bTime" data-lar="الساعة" data-len="Time"><option value="10" data-ar="١٠ الصبح" data-en="10 am">١٠ الصبح</option><option value="12" data-ar="١٢ الضهر" data-en="12 pm">١٢ الضهر</option><option value="15" data-ar="٣ العصر" data-en="3 pm">٣ العصر</option><option value="18" data-ar="٦ المغرب" data-en="6 pm">٦ المغرب</option><option value="20" data-ar="٨ بالليل" data-en="8 pm">٨ بالليل</option></select></div>
+</div>
+<div class="row two">
+<div class="field"><label for="bNote" data-ar="ملاحظات" data-en="Notes">ملاحظات</label>
+<textarea id="bNote" name="bNote" data-lar="ملاحظات" data-len="Notes" data-ph-ar="مثال: وجع في الضرس الشمال من يومين" data-ph-en="Example: pain in the left molar for two days" placeholder="مثال: وجع في الضرس الشمال من يومين"></textarea></div>
+</div>
+<button class="btn btn-wa" type="submit" data-ar="ابعت الحجز على واتساب" data-en="Send the booking on WhatsApp">ابعت الحجز على واتساب</button>
+<p class="hint" data-ar="مفيش تسجيل ولا دفع على الصفحة. الميعاد بيتأكد على واتساب أو بالتليفون." data-en="No sign-up and no payment on the page. Appointments are confirmed on WhatsApp or by phone.">مفيش تسجيل ولا دفع على الصفحة. الميعاد بيتأكد على واتساب أو بالتليفون.</p>
+</form>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot">
+<div><strong data-ar="عيادة النيل للأسنان" data-en="Nile Dental Clinic">عيادة النيل للأسنان</strong><br><span data-ar="مدينة نصر، القاهرة" data-en="Nasr City, Cairo">مدينة نصر، القاهرة</span></div>
+<div><span data-ar="واتساب:" data-en="WhatsApp:">واتساب:</span> <a href="https://wa.me/201000000000" rel="noopener">0100 000 0000</a></div>
+<div><span data-ar="تليفون:" data-en="Phone:">تليفون:</span> <a href="tel:+201000000000">0100 000 0000</a></div>
+</div>
+<div class="sample" data-ar="دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي لعيادة أسنان: خدمات بأسعار، حجز على واتساب، اتجاه صحيح للغتين، وتحميل سريع على الموبايل. العيادة والأرقام والأسعار هنا مجرد مثال." data-en="This is a sample one-page site for a dental clinic: priced services, a WhatsApp booking form, correct direction for both languages and fast loading on a phone. The clinic, numbers and prices here are examples only.">دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي لعيادة أسنان: خدمات بأسعار، حجز على واتساب، اتجاه صحيح للغتين، وتحميل سريع على الموبايل. العيادة والأرقام والأسعار هنا مجرد مثال.</div>
+</div></footer>
+<a class="floatwa" href="https://wa.me/201000000000" rel="noopener" data-ar="احجز على واتساب" data-en="Book on WhatsApp">احجز على واتساب</a>
+<script>
+(function(){
+  var titles={ar:عيادة النيل للأسنان - صفحة عربية وإنجليزية سريعة,en:Nile Dental Clinic - fast Arabic and English one-page site};
+  var descs={ar:نموذج صفحة واحدة بالعربي والإنجليزي لعيادة أسنان: خدمات بأسعار، حجز كشف على واتساب، مواعيد وعنوان. صفحة نموذجية لعرض التصميم.,en:Sample one-page site in Arabic and English for a dental clinic: priced services, a WhatsApp booking form, hours and address. A demo page showing the design.};
+  var msg={ar:%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%86%D9%8A%D9%84%20%D9%84%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86,en:Appointment%20at%20Nile%20Dental%20Clinic};
+  var lang="ar";
+  function apply(next){
+    lang=next;
+    var doc=document.documentElement;
+    doc.lang=next;
+    doc.dir=(next==="ar")?"rtl":"ltr";
+    document.title=titles[next];
+    var m=document.querySelector('meta[name="description"]');
+    if(m){m.setAttribute("content",descs[next]);}
+    var nodes=document.querySelectorAll("[data-ar][data-en]");
+    for(var i=0;i<nodes.length;i++){nodes[i].textContent=nodes[i].getAttribute("data-"+next);}
+    var phs=document.querySelectorAll("[data-ph-ar][data-ph-en]");
+    for(var j=0;j<phs.length;j++){phs[j].setAttribute("placeholder",phs[j].getAttribute("data-ph-"+next));}
+    var btn=document.getElementById("langBtn");
+    btn.setAttribute("aria-label",(next==="ar")?"Switch to English":"التبديل إلى العربية");
+  }
+  document.getElementById("langBtn").addEventListener("click",function(){apply(lang==="ar"?"en":"ar");});
+  document.getElementById("bookForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var lines=[msg[lang]];
+    var els=document.querySelectorAll("#bookForm [data-lar]");
+    for(var i=0;i<els.length;i++){
+      var el=els[i],v="";
+      if(el.tagName==="SELECT"){var o=el.options[el.selectedIndex];v=o.getAttribute("data-"+lang)||o.textContent;}
+      else{v=(el.value||"").trim();}
+      lines.push(el.getAttribute("data-l"+lang)+": "+(v||"-"));
+    }
+    var url="https://wa.me/201000000000?text="+encodeURIComponent(lines.join("\n"));
+    window.open(url,"_blank","noopener");
+  });
+  document.documentElement.classList.add("js");
+  var fw=document.querySelector(".floatwa");
+  function onScroll(){if(!fw){return;}if(window.scrollY>420){fw.classList.add("on");}else{fw.classList.remove("on");}}
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
