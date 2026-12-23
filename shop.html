@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>متجر دار - صفحة عربية وإنجليزية سريعة</title>
+<meta name="description" content="نموذج صفحة واحدة بالعربي والإنجليزي لمتجر هدوم ومفروشات: منتجات بأسعار، وطلب على واتساب. صفحة نموذجية لعرض التصميم.">
+<meta name="theme-color" content="#8c4a2f">
+<style>
+:root{--ink:#2a1a12;--muted:#7a6558;--acc:#8a2f1d;--acc2:#b8452a;--bg:#fff8ee;--card:#fffdfa;--line:#ecdfd0;--tint:#f8ece0;--pill:#eef0e2;--pillink:#4f5d2f;--pillline:#dde1c8;--g1:#8a2f1d;--g2:#c98b2e;--glow:#fde6c8;--foot:#3a1d14;--footink:#f0e0d3;--footmute:#c3a795}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75;font-size:17px;overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto;display:block}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 18px}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.2px}
+.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--g1),var(--g2));display:grid;place-items:center;color:#fff;font-size:18px;font-weight:800}
+.pill{font-size:12px;font-weight:700;color:var(--pillink);background:var(--pill);border:1px solid var(--pillline);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.lang{font:inherit;font-size:13px;font-weight:800;color:var(--acc);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+.lang:active{transform:translateY(1px)}
+.headtools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hero{padding-top:34px;padding-bottom:10px;position:relative}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:260px;background:radial-gradient(120% 100% at 80% 0%,var(--glow) 0%,rgba(255,255,255,0) 62%);z-index:-1}
+.hero h1{font-size:clamp(27px,7.2vw,45px);line-height:1.24;margin:0 0 12px;letter-spacing:-.4px}
+.hero p{margin:0 0 22px;color:var(--muted);font-size:18px;max-width:34em}
+.hero h1,.hero p,.stats span{min-width:0}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 20px;font-size:17px;min-height:52px;max-width:100%;border:0;font-family:inherit;cursor:pointer;text-align:center}
+.btn-wa{background:#25d366;color:#06301a;box-shadow:0 6px 18px rgba(37,211,102,.26)}
+.btn-tel{background:var(--acc);color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.btn:active{transform:translateY(1px)}
+.stats{display:block;margin:24px 0 6px;color:var(--muted);font-size:15px}
+.stats span{display:block;margin:4px 0}
+.stats b{color:var(--ink);font-size:17px}
+.stats em{font-style:normal}
+@media(min-width:640px){.stats{display:flex;gap:26px;flex-wrap:wrap}.stats span{display:inline;margin:0}}
+section{padding-top:32px;padding-bottom:32px}
+h2{font-size:clamp(21px,4.6vw,29px);margin:0 0 6px;letter-spacing:-.3px}
+.sub{margin:0 0 18px;color:var(--muted);font-size:16px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--tint);display:grid;place-items:center;color:var(--acc)}
+.thumb{height:152px;border-radius:14px;overflow:hidden;margin-bottom:12px;background:var(--tint)}
+.thumb svg{width:100%;height:100%}
+.price{font-weight:800;color:var(--acc);margin-top:8px;font-size:16px}
+.menu{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.menu h3{margin:0 0 4px;font-size:19px;color:var(--acc)}
+.menu .cat{margin:0 0 14px;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.4px}
+.dish{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.dish:last-child{border-bottom:0}
+.dish .n{font-weight:600;min-width:0}
+.dish .d{display:block;font-weight:400;font-size:14px;color:var(--muted);line-height:1.55}
+.dish .p{font-weight:800;color:var(--acc);white-space:nowrap;font-size:15.5px;flex:0 0 auto}
+.about{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.about ul{margin:10px 0 0;padding:0 18px 0 0;color:var(--muted)}
+.about li{margin:7px 0}
+[dir=ltr] .about ul{padding:0 0 0 18px}
+.book{background:linear-gradient(180deg,var(--card),var(--bg));border:1px solid var(--line);border-radius:20px;padding:22px}
+.row{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:560px){.row.two{grid-template-columns:1fr 1fr}}
+.field{margin:0 0 12px}
+.field label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;max-width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.field textarea{min-height:76px;resize:vertical}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0}
+footer{background:var(--foot);color:var(--footink);margin-top:20px;padding:26px 0}
+footer a{color:#fff}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;font-size:15px}
+.sample{font-size:13px;color:var(--footmute);margin-top:14px;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+.floatwa{position:fixed;inset-inline-start:16px;bottom:16px;max-width:calc(100% - 32px);z-index:9;background:#25d366;color:#06301a;border-radius:999px;padding:13px 18px;font-weight:800;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.22);transition:opacity .18s ease,transform .18s ease}
+html.js .floatwa{opacity:0;transform:translateY(10px);pointer-events:none}
+html.js .floatwa.on{opacity:1;transform:none;pointer-events:auto}
+@media(min-width:900px){.floatwa{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><span class="mark">د</span><span data-ar="متجر دار" data-en="Dar Store">متجر دار</span></div>
+<div class="headtools">
+<span class="pill" data-ar="صفحة نموذجية" data-en="Sample page">صفحة نموذجية</span>
+<button id="langBtn" class="lang" type="button" data-ar="English" data-en="العربية" aria-label="Switch language">English</button>
+</div>
+</div></header>
+<main>
+<div class="wrap hero">
+<h1 data-ar="هدوم ومفروشات قطن مصري، وتوصيل في ٤٨ ساعة" data-en="Egyptian cotton clothes and home goods, delivered in 48 hours">هدوم ومفروشات قطن مصري، وتوصيل في ٤٨ ساعة</h1>
+<p data-ar="قطع قليلة مختارة، قطن مصري وأقمشة بتتدفع مرة وتعيش سنين، ومقاسات لكل الأسرة، والطلب على واتساب في نص دقيقة بدون تطبيق." data-en="A small, chosen range in Egyptian cotton and fabrics that last years, sizes for the whole family, and an order on WhatsApp in half a minute with no app.">قطع قليلة مختارة، قطن مصري وأقمشة بتتدفع مرة وتعيش سنين، ومقاسات لكل الأسرة، والطلب على واتساب في نص دقيقة بدون تطبيق.</p>
+<div class="cta"><a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AF%D8%A7%D8%B1" rel="noopener" data-ar="اطلب على واتساب" data-en="Order on WhatsApp">اطلب على واتساب</a>
+<a class="btn btn-tel" href="tel:+201000000000" data-ar="اتصل بالمتجر" data-en="Call the shop">اتصل بالمتجر</a></div>
+<div class="stats"><span><b data-ar="٤.٧ من ٥" data-en="4.7 of 5">٤.٧ من ٥</b> <em data-ar="تقييم العملاء" data-en="customer rating">تقييم العملاء</em></span><span><b data-ar="٣٠٠٠+" data-en="3,000+">٣٠٠٠+</b> <em data-ar="طلب متوصل" data-en="orders delivered">طلب متوصل</em></span><span><b data-ar="٤٨ ساعة" data-en="48 hours">٤٨ ساعة</b> <em data-ar="مدة التوصيل" data-en="delivery time">مدة التوصيل</em></span></div>
+</div>
+<section><div class="wrap">
+<h2 data-ar="المنتجات والأسعار" data-en="Products and prices">المنتجات والأسعار</h2>
+<p class="sub" data-ar="الأسعار بالجنيه المصري، والتوصيل مجانا للطلبات فوق ١٥٠٠ جنيه." data-en="Prices in Egyptian pounds, and delivery is free on orders over EGP 1,500.">الأسعار بالجنيه المصري، والتوصيل مجانا للطلبات فوق ١٥٠٠ جنيه.</p>
+<div class="grid g3">
+<div class="menu">
+<h3 data-ar="هدوم رجالي" data-en="Menswear">هدوم رجالي</h3>
+<div class="cat" data-ar="قطن مصري" data-en="Egyptian cotton">قطن مصري</div>
+<div class="dish"><span class="n"><span data-ar="قميص كتان" data-en="Linen shirt">قميص كتان</span><span class="d" data-ar="أكمام طويلة، ٤ ألوان" data-en="Long sleeve, four colours">أكمام طويلة، ٤ ألوان</span></span><span class="p" data-ar="٧٥٠" data-en="750">٧٥٠</span></div>
+<div class="dish"><span class="n"><span data-ar="تيشيرت قطن ثقيل" data-en="Heavy cotton t-shirt">تيشيرت قطن ثقيل</span><span class="d" data-ar="وزن ٢٤٠ جرام، بيقعد على المقاس" data-en="240 gsm, holds its shape">وزن ٢٤٠ جرام، بيقعد على المقاس</span></span><span class="p" data-ar="٣٥٠" data-en="350">٣٥٠</span></div>
+<div class="dish"><span class="n"><span data-ar="بنطلون شينو" data-en="Chino trousers">بنطلون شينو</span><span class="d" data-ar="قصّة مستقيمة، مقاسات ٣٠ لـ ٤٠" data-en="Straight cut, sizes 30 to 40">قصّة مستقيمة، مقاسات ٣٠ لـ ٤٠</span></span><span class="p" data-ar="٩٥٠" data-en="950">٩٥٠</span></div>
+</div>
+<div class="menu">
+<h3 data-ar="هدوم حريمي" data-en="Womenswear">هدوم حريمي</h3>
+<div class="cat" data-ar="قصّات واسعة" data-en="Relaxed cuts">قصّات واسعة</div>
+<div class="dish"><span class="n"><span data-ar="فستان صيفي" data-en="Summer dress">فستان صيفي</span><span class="d" data-ar="كتان مخلوط، بأزرار" data-en="Linen blend, buttoned">كتان مخلوط، بأزرار</span></span><span class="p" data-ar="١٢٠٠" data-en="1,200">١٢٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="بلوزة ساتان" data-en="Satin blouse">بلوزة ساتان</span><span class="d" data-ar="بحمالات، ٣ ألوان" data-en="Sleeveless, three colours">بحمالات، ٣ ألوان</span></span><span class="p" data-ar="٦٥٠" data-en="650">٦٥٠</span></div>
+<div class="dish"><span class="n"><span data-ar="طقم بيت" data-en="Home set">طقم بيت</span><span class="d" data-ar="قطن، بلوزة وبنطلون" data-en="Cotton, top and trousers">قطن، بلوزة وبنطلون</span></span><span class="p" data-ar="٩٩٠" data-en="990">٩٩٠</span></div>
+</div>
+<div class="menu">
+<h3 data-ar="مفروشات البيت" data-en="Home goods">مفروشات البيت</h3>
+<div class="cat" data-ar="لكل المقاسات" data-en="All bed sizes">لكل المقاسات</div>
+<div class="dish"><span class="n"><span data-ar="طقم ملاءات قطن" data-en="Cotton sheet set">طقم ملاءات قطن</span><span class="d" data-ar="ملاءة وغطا و٢ كيس مخدة" data-en="Sheet, duvet cover and two pillowcases">ملاءة وغطا و٢ كيس مخدة</span></span><span class="p" data-ar="١٤٠٠" data-en="1,400">١٤٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="بطانية قطن" data-en="Cotton blanket">بطانية قطن</span><span class="d" data-ar="خفيفة للصيف، مقاس كامل" data-en="Light summer weight, full size">خفيفة للصيف، مقاس كامل</span></span><span class="p" data-ar="١١٠٠" data-en="1,100">١١٠٠</span></div>
+<div class="dish"><span class="n"><span data-ar="طقم فوط" data-en="Towel set">طقم فوط</span><span class="d" data-ar="٤ قطع قطن مغسول" data-en="Four pieces, washed cotton">٤ قطع قطن مغسول</span></span><span class="p" data-ar="٦٥٠" data-en="650">٦٥٠</span></div>
+</div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2 data-ar="ليه بتشتري من هنا" data-en="Why buy here">ليه بتشتري من هنا</h2>
+<p class="sub" data-ar="منتج قليل بس مختار، ومقاسات بتتظبط، واستبدال من غير كلام كتير." data-en="A short range, sizes that are right, and returns without an argument.">منتج قليل بس مختار، ومقاسات بتتظبط، واستبدال من غير كلام كتير.</p>
+<div class="grid g3">
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16v13H4zM8 7V5a4 4 0 0 1 8 0v2"/></svg></div><h3 data-ar="استبدال ١٤ يوم" data-en="14-day returns">استبدال ١٤ يوم</h3><p data-ar="مقاس مش مظبوط؟ بنستبدله من غير مصاريف." data-en="Wrong size? We swap it at no cost.">مقاس مش مظبوط؟ بنستبدله من غير مصاريف.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3 data-ar="توصيل ٤٨ ساعة" data-en="Delivery in 48 hours">توصيل ٤٨ ساعة</h3><p data-ar="القاهرة والجيزة في يوم، وباقي المحافظات في يومين." data-en="Cairo and Giza next day, other governorates in two.">القاهرة والجيزة في يوم، وباقي المحافظات في يومين.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.5 6H21l-5 4 2 7-6-4-6 4 2-7-5-4h6.5z"/></svg></div><h3 data-ar="قطن مصري" data-en="Egyptian cotton">قطن مصري</h3><p data-ar="أقمشة من مصانع المحلة، مش مستوردة ومش مخلوطة." data-en="Fabric from Mahalla mills, not imported and not blended.">أقمشة من مصانع المحلة، مش مستوردة ومش مخلوطة.</p></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2 data-ar="الأكثر طلبا" data-en="Most ordered">الأكثر طلبا</h2>
+<p class="sub" data-ar="الأسعار للقطعة الواحدة، وفيه مقاسات لكل حاجة." data-en="Prices are per piece, and every item comes in several sizes.">الأسعار للقطعة الواحدة، وفيه مقاسات لكل حاجة.</p>
+<div class="grid g3">
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="#e3cdb2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a86a3d"/><stop offset="1" stop-color="#e3cdb2"/></linearGradient></defs><rect width="300" height="152" fill="#f0dfc8"/><rect x="86" y="52" width="128" height="76" rx="8" fill="#fffaf3" opacity=".95"/><rect x="86" y="52" width="128" height="18" rx="8" fill="#c98b5e"/><rect x="106" y="40" width="88" height="16" rx="6" fill="#e8d6bd"/><path d="M100 140h100" stroke="#a86a3d" stroke-width="4" opacity=".4"/></svg></div><h3 data-ar="طقم ملاءات قطن" data-en="Cotton sheet set">طقم ملاءات قطن</h3><p data-ar="ملاءة وغطا وكيسين مخدة، مقاسات من فردي لكينج." data-en="Sheet, duvet cover and two pillowcases, single to king.">ملاءة وغطا وكيسين مخدة، مقاسات من فردي لكينج.</p><div class="price" data-ar="١٤٠٠ جنيه" data-en="EGP 1,400">١٤٠٠ جنيه</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="#efe2cf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b0764a"/><stop offset="1" stop-color="#efe2cf"/></linearGradient></defs><rect width="300" height="152" fill="#f6ecdd"/><path d="M120 44l30-14 30 14 22 10-12 22-14-8v52h-52V68l-14 8-12-22z" fill="#fffaf3" stroke="#c98b5e" stroke-width="2"/><path d="M138 52l12 10 12-10" stroke="#c98b5e" stroke-width="3" fill="none"/></svg></div><h3 data-ar="قميص كتان" data-en="Linen shirt">قميص كتان</h3><p data-ar="أكمام طويلة، بيتبهدل شياكة ومش بيتكرمش بسرعة." data-en="Long sleeve, creases the good way and holds up.">أكمام طويلة، بيتبهدل شياكة ومش بيتكرمش بسرعة.</p><div class="price" data-ar="٧٥٠ جنيه" data-en="EGP 750">٧٥٠ جنيه</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 152" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="#e6d3b8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a6136"/><stop offset="1" stop-color="#e6d3b8"/></linearGradient></defs><rect width="300" height="152" fill="#f3e6d2"/><rect x="70" y="60" width="70" height="60" rx="6" fill="#fffaf3" stroke="#c98b5e" stroke-width="2"/><rect x="86" y="72" width="38" height="36" rx="4" fill="#e8d6bd"/><rect x="150" y="52" width="80" height="68" rx="6" fill="#fffaf3" stroke="#c98b5e" stroke-width="2"/><rect x="166" y="66" width="48" height="40" rx="4" fill="#e8d6bd"/></svg></div><h3 data-ar="طقم فوط" data-en="Towel set">طقم فوط</h3><p data-ar="٤ قطع قطن مغسول، ناعم من أول استعمال." data-en="Four pieces of washed cotton, soft from the first use.">٤ قطع قطن مغسول، ناعم من أول استعمال.</p><div class="price" data-ar="٦٥٠ جنيه" data-en="EGP 650">٦٥٠ جنيه</div></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="about">
+<h2 data-ar="عن المتجر" data-en="About the shop">عن المتجر</h2>
+<p data-ar="متجر صغير في الزمالك فتح سنة ٢٠١٦، بيبيع هدوم ومفروشات من قطن مصري، ومفيش عنده مخزون كبير: بيجيب من المصنع على قد الطلب عشان السعر يفضل معقول." data-en="A small shop in Zamalek, open since 2016, selling clothes and home goods in Egyptian cotton. It keeps little stock and orders from the mill to size, which keeps the prices sane.">متجر صغير في الزمالك فتح سنة ٢٠١٦، بيبيع هدوم ومفروشات من قطن مصري، ومفيش عنده مخزون كبير: بيجيب من المصنع على قد الطلب عشان السعر يفضل معقول.</p>
+<ul>
+<li data-ar="المواعيد: السبت للخميس من ١١ الصبح لـ ٩ بالليل" data-en="Hours: Saturday to Thursday, 11 am to 9 pm">المواعيد: السبت للخميس من ١١ الصبح لـ ٩ بالليل</li>
+<li data-ar="العنوان: ٧ شارع البرازيل، الزمالك، القاهرة" data-en="Address: 7 Brazil St, Zamalek, Cairo">العنوان: ٧ شارع البرازيل، الزمالك، القاهرة</li>
+<li data-ar="الاستبدال خلال ١٤ يوم بشرط وجود الفاتورة" data-en="Returns within 14 days with the receipt">الاستبدال خلال ١٤ يوم بشرط وجود الفاتورة</li>
+<li data-ar="الدفع كاش عند الاستلام أو تحويل أو فودافون كاش" data-en="Cash on delivery, bank transfer or Vodafone Cash">الدفع كاش عند الاستلام أو تحويل أو فودافون كاش</li>
+</ul>
+</div></div></section>
+<section><div class="wrap"><div class="book">
+<h2 data-ar="اطلب من المتجر" data-en="Place an order">اطلب من المتجر</h2>
+<p class="sub" data-ar="اختار المنتج والمقاس، وهنفتحلك واتساب برسالة الطلب جاهزة، وهنأكدلك السعر والتوصيل." data-en="Pick the item and the size, and WhatsApp opens with the order written. We confirm the price and the delivery.">اختار المنتج والمقاس، وهنفتحلك واتساب برسالة الطلب جاهزة، وهنأكدلك السعر والتوصيل.</p>
+<form id="bookForm">
+<div class="row two">
+<div class="field"><label for="bName" data-ar="الاسم" data-en="Name">الاسم</label>
+<input id="bName" name="bName" data-lar="الاسم" data-len="Name" type="text" data-ph-ar="اكتب اسمك" data-ph-en="Your name" placeholder="اكتب اسمك"></div>
+<div class="field"><label for="bPhone" data-ar="رقم الموبايل" data-en="Mobile number">رقم الموبايل</label>
+<input id="bPhone" name="bPhone" data-lar="رقم الموبايل" data-len="Mobile number" type="text" data-ph-ar="01xxxxxxxxx" data-ph-en="01xxxxxxxxx" placeholder="01xxxxxxxxx"></div>
+</div>
+<div class="row two">
+<div class="field"><label for="bItem" data-ar="المنتج" data-en="Item">المنتج</label>
+<select id="bItem" name="bItem" data-lar="المنتج" data-len="Item"><option value="sheet" data-ar="طقم ملاءات قطن" data-en="Cotton sheet set">طقم ملاءات قطن</option><option value="shirt" data-ar="قميص كتان" data-en="Linen shirt">قميص كتان</option><option value="tee" data-ar="تيشيرت قطن" data-en="Cotton t-shirt">تيشيرت قطن</option><option value="dress" data-ar="فستان صيفي" data-en="Summer dress">فستان صيفي</option><option value="towel" data-ar="طقم فوط" data-en="Towel set">طقم فوط</option><option value="other" data-ar="حاجة تانية" data-en="Something else">حاجة تانية</option></select></div>
+<div class="field"><label for="bSize" data-ar="المقاس" data-en="Size">المقاس</label>
+<select id="bSize" name="bSize" data-lar="المقاس" data-len="Size"><option value="s" data-ar="S" data-en="S">S</option><option value="m" data-ar="M" data-en="M">M</option><option value="l" data-ar="L" data-en="L">L</option><option value="xl" data-ar="XL" data-en="XL">XL</option><option value="one" data-ar="مقاس واحد" data-en="One size">مقاس واحد</option><option value="single" data-ar="فردي" data-en="Single">فردي</option><option value="king" data-ar="كينج" data-en="King">كينج</option></select></div>
+</div>
+<div class="row two">
+<div class="field"><label for="bQty" data-ar="الكمية" data-en="Quantity">الكمية</label>
+<select id="bQty" name="bQty" data-lar="الكمية" data-len="Quantity"><option value="1" data-ar="١" data-en="1">١</option><option value="2" data-ar="٢" data-en="2">٢</option><option value="3" data-ar="٣" data-en="3">٣</option><option value="5" data-ar="٥ أو أكتر" data-en="5 or more">٥ أو أكتر</option></select></div>
+<div class="field"><label for="bArea" data-ar="المنطقة" data-en="Area">المنطقة</label>
+<input id="bArea" name="bArea" data-lar="المنطقة" data-len="Area" type="text" data-ph-ar="مثال: المعادي، القاهرة" data-ph-en="Example: Maadi, Cairo" placeholder="مثال: المعادي، القاهرة"></div>
+</div>
+<div class="row two">
+<div class="field"><label for="bNote" data-ar="ملاحظات" data-en="Notes">ملاحظات</label>
+<textarea id="bNote" name="bNote" data-lar="ملاحظات" data-len="Notes" data-ph-ar="مثال: عايز اللون الأزرق لو موجود" data-ph-en="Example: the blue one if you have it" placeholder="مثال: عايز اللون الأزرق لو موجود"></textarea></div>
+</div>
+<button class="btn btn-wa" type="submit" data-ar="ابعت الطلب على واتساب" data-en="Send the order on WhatsApp">ابعت الطلب على واتساب</button>
+<p class="hint" data-ar="مفيش دفع على الصفحة. بنأكد السعر والتوصيل على واتساب قبل ما نبعته." data-en="No payment on the page. We confirm the price and the delivery on WhatsApp before sending.">مفيش دفع على الصفحة. بنأكد السعر والتوصيل على واتساب قبل ما نبعته.</p>
+</form>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot">
+<div><strong data-ar="متجر دار" data-en="Dar Store">متجر دار</strong><br><span data-ar="الزمالك، القاهرة" data-en="Zamalek, Cairo">الزمالك، القاهرة</span></div>
+<div><span data-ar="واتساب:" data-en="WhatsApp:">واتساب:</span> <a href="https://wa.me/201000000000" rel="noopener">0100 000 0000</a></div>
+<div><span data-ar="تليفون:" data-en="Phone:">تليفون:</span> <a href="tel:+201000000000">0100 000 0000</a></div>
+</div>
+<div class="sample" data-ar="دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي لمتجر: منتجات بأسعار، طلب على واتساب، اتجاه صحيح للغتين، وتحميل سريع على الموبايل. المتجر والأرقام والأسعار هنا مجرد مثال." data-en="This is a sample one-page site for a shop: products with prices, WhatsApp ordering, correct direction for both languages and fast loading on a phone. The shop, numbers and prices here are examples only.">دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي لمتجر: منتجات بأسعار، طلب على واتساب، اتجاه صحيح للغتين، وتحميل سريع على الموبايل. المتجر والأرقام والأسعار هنا مجرد مثال.</div>
+</div></footer>
+<a class="floatwa" href="https://wa.me/201000000000" rel="noopener" data-ar="اطلب على واتساب" data-en="Order on WhatsApp">اطلب على واتساب</a>
+<script>
+(function(){
+  var titles={ar:متجر دار - صفحة عربية وإنجليزية سريعة,en:Dar Store - fast Arabic and English one-page site};
+  var descs={ar:نموذج صفحة واحدة بالعربي والإنجليزي لمتجر هدوم ومفروشات: منتجات بأسعار، وطلب على واتساب. صفحة نموذجية لعرض التصميم.,en:Sample one-page site in Arabic and English for a clothing and home goods shop: products with prices and WhatsApp ordering. A demo page showing the design.};
+  var msg={ar:%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AF%D8%A7%D8%B1,en:Order%20from%20Dar%20Store};
+  var lang="ar";
+  function apply(next){
+    lang=next;
+    var doc=document.documentElement;
+    doc.lang=next;
+    doc.dir=(next==="ar")?"rtl":"ltr";
+    document.title=titles[next];
+    var m=document.querySelector('meta[name="description"]');
+    if(m){m.setAttribute("content",descs[next]);}
+    var nodes=document.querySelectorAll("[data-ar][data-en]");
+    for(var i=0;i<nodes.length;i++){nodes[i].textContent=nodes[i].getAttribute("data-"+next);}
+    var phs=document.querySelectorAll("[data-ph-ar][data-ph-en]");
+    for(var j=0;j<phs.length;j++){phs[j].setAttribute("placeholder",phs[j].getAttribute("data-ph-"+next));}
+    var btn=document.getElementById("langBtn");
+    btn.setAttribute("aria-label",(next==="ar")?"Switch to English":"التبديل إلى العربية");
+  }
+  document.getElementById("langBtn").addEventListener("click",function(){apply(lang==="ar"?"en":"ar");});
+  document.getElementById("bookForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var lines=[msg[lang]];
+    var els=document.querySelectorAll("#bookForm [data-lar]");
+    for(var i=0;i<els.length;i++){
+      var el=els[i],v="";
+      if(el.tagName==="SELECT"){var o=el.options[el.selectedIndex];v=o.getAttribute("data-"+lang)||o.textContent;}
+      else{v=(el.value||"").trim();}
+      lines.push(el.getAttribute("data-l"+lang)+": "+(v||"-"));
+    }
+    var url="https://wa.me/201000000000?text="+encodeURIComponent(lines.join("\n"));
+    window.open(url,"_blank","noopener");
+  });
+  document.documentElement.classList.add("js");
+  var fw=document.querySelector(".floatwa");
+  function onScroll(){if(!fw){return;}if(window.scrollY>420){fw.classList.add("on");}else{fw.classList.remove("on");}}
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
