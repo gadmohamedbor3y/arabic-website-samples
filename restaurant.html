@@ -75,6 +75,26 @@ footer a{color:#fff}
 .sample{font-size:13px;color:#c3a795;margin-top:14px;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
 .floatwa{position:fixed;inset-inline-start:16px;bottom:16px;max-width:calc(100% - 32px);z-index:9;background:#25d366;color:#06301a;border-radius:999px;padding:13px 18px;font-weight:800;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.22)}.floatwa{transition:opacity .18s ease,transform .18s ease}html.js .floatwa{opacity:0;transform:translateY(10px);pointer-events:none}html.js .floatwa.on{opacity:1;transform:none;pointer-events:auto}
 @media(min-width:900px){.floatwa{display:none}}
+
+.order{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.ogroup{margin:14px 0 2px;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.4px}
+.ogroup:first-child{margin-top:0}
+.oitem{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.oitem:last-of-type{border-bottom:0}
+.oname{flex:1 1 auto;font-weight:600;min-width:0;line-height:1.4}
+.oprice{font-weight:800;color:var(--clay);font-size:15px;white-space:nowrap;flex:0 0 auto}
+.oqty{display:flex;align-items:center;border:1px solid #e3d3c2;border-radius:999px;background:#fff;flex:0 0 auto}
+.qbtn{width:40px;height:40px;border:0;background:transparent;font:inherit;font-size:21px;font-weight:800;color:var(--clay);cursor:pointer;line-height:1;padding:0}
+.qbtn:disabled{opacity:.3;cursor:default}
+.qv{min-width:24px;text-align:center;font-weight:800;font-size:16px}
+.orderbar{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.ordertotal{font-size:15px;font-weight:700;color:var(--muted)}
+.ordertotal b{font-size:21px;color:var(--clay);font-weight:800;margin-inline-start:8px}
+#orderBtn:disabled{opacity:.45;box-shadow:none}
+.qrbox{display:flex;align-items:center;gap:14px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.qrbox svg{width:98px;height:98px;flex:0 0 auto;background:#fff;padding:7px;border:1px solid var(--line);border-radius:12px}
+.qrbox p{margin:0;font-size:14px;color:var(--muted);line-height:1.65}
+#qrdata{display:none}
 </style>
 </head>
 <body>
@@ -125,7 +145,43 @@ footer a{color:#fff}
 </div>
 </div></section>
 
-<section><div class="wrap">
+<section><div class="wrap"><h2 data-ar="اطلب أونلاين" data-en="Order online">اطلب أونلاين</h2><p class="sub" data-ar="اختار الأصناف والكمية، والمجموع بيتحسب لوحده، والطلب كله بيوصل على واتساب في رسالة واحدة." data-en="Pick your dishes and the quantity. The total adds up as you go, and the whole order arrives on WhatsApp in one message.">اختار الأصناف والكمية، والمجموع بيتحسب لوحده، والطلب كله بيوصل على واتساب في رسالة واحدة.</p><div class="order"><div class="ogroup" data-ar="الفطار" data-en="Breakfast">الفطار</div><div class="oitem" data-name-ar="فول بالزيت الحار" data-name-en="Fava beans in chilli oil" data-price="35"><span class="oname" data-ar="فول بالزيت الحار" data-en="Fava beans in chilli oil">فول بالزيت الحار</span><span class="oprice">35 <span data-ar="جنيه" data-en="EGP">جنيه</span></span><span class="oqty"><button class="qbtn" type="button" data-step="-1" aria-label="قلل">−</button><span class="qv">0</span><button class="qbtn" type="button" data-step="1" aria-label="زود">+</button></span></div><div class="oitem" data-name-ar="طعمية (٤ حبات)" data-name-en="Falafel (4 pieces)" data-price="25"><span class="oname" data-ar="طعمية (٤ حبات)" data-en="Falafel (4 pieces)">طعمية (٤ حبات)</span><span class="oprice">25 <span data-ar="جنيه" data-en="EGP">جنيه</span></span><span class="oqty"><button class="qbtn" type="button" data-step="-1" aria-label="قلل">−</button><span class="qv">0</span><button class="qbtn" type="button" data-step="1" aria-label="زود">+</button></span></div><div class="oitem" data-name-ar="بيض بالبسطرمة" data-name-en="Eggs with basturma" data-price="65"><span class="oname" data-ar="بيض بالبسطرمة" data-en="Eggs with basturma">بيض بالبسطرمة</span><span class="oprice">65 <span data-ar="جنيه" data-en="EGP">جنيه</span></span><span class="oqty"><button class="qbtn" type="button" data-step="-1" aria-label="قلل">−</button><span class="qv">0</span><button class="qbtn" type="button" data-step="1" aria-label="زود">+</button></span></div><div class="ogroup" data-ar="المشاوي" data-en="From the grill">المشاوي</div><div class="oitem" data-name-ar="كفتة مشوية" data-name-en="Grilled kofta" data-price="180"><span class="oname" data-ar="كفتة مشوية" data-en="Grilled kofta">كفتة مشوية</span><span class="oprice">180 <span data-ar="جنيه" data-en="EGP">جنيه</span></span><span class="oqty"><button class="qbtn" type="button" data-step="-1" aria-label="قلل">−</button><span class="qv">0</span><button class="qbtn" type="button" data-step="1" aria-label="زود">+</button></span></div><div class="oitem" data-name-ar="ريش ضاني" data-name-en="Lamb chops" data-price="240"><span class="oname" data-ar="ريش ضاني" data-en="Lamb chops">ريش ضاني</span><span class="oprice">240 <span data-ar="جنيه" data-en="EGP">جنيه</span></span><span class="oqty"><button class="qbtn" type="button" data-step="-1" aria-label="قلل">−</button><span class="qv">0</span><button class="qbtn" type="button" data-step="1" aria-label="زود">+</button></span></div><div class="oitem" data-name-ar="فراخ مشوية" data-name-en="Grilled chicken" data-price="150"><span class="oname" data-ar="فراخ مشوية" data-en="Grilled chicken">فراخ مشوية</span><span class="oprice">150 <span data-ar="جنيه" data-en="EGP">جنيه</span></span><span class="oqty"><button class="qbtn" type="button" data-step="-1" aria-label="قلل">−</button><span class="qv">0</span><button class="qbtn" type="button" data-step="1" aria-label="زود">+</button></span></div><div class="ogroup" data-ar="الحلويات" data-en="Desserts">الحلويات</div><div class="oitem" data-name-ar="أم علي" data-name-en="Om Ali" data-price="55"><span class="oname" data-ar="أم علي" data-en="Om Ali">أم علي</span><span class="oprice">55 <span data-ar="جنيه" data-en="EGP">جنيه</span></span><span class="oqty"><button class="qbtn" type="button" data-step="-1" aria-label="قلل">−</button><span class="qv">0</span><button class="qbtn" type="button" data-step="1" aria-label="زود">+</button></span></div><div class="oitem" data-name-ar="كنافة بالمانجا" data-name-en="Mango konafa" data-price="60"><span class="oname" data-ar="كنافة بالمانجا" data-en="Mango konafa">كنافة بالمانجا</span><span class="oprice">60 <span data-ar="جنيه" data-en="EGP">جنيه</span></span><span class="oqty"><button class="qbtn" type="button" data-step="-1" aria-label="قلل">−</button><span class="qv">0</span><button class="qbtn" type="button" data-step="1" aria-label="زود">+</button></span></div><div class="oitem" data-name-ar="رز بلبن" data-name-en="Rice pudding" data-price="40"><span class="oname" data-ar="رز بلبن" data-en="Rice pudding">رز بلبن</span><span class="oprice">40 <span data-ar="جنيه" data-en="EGP">جنيه</span></span><span class="oqty"><button class="qbtn" type="button" data-step="-1" aria-label="قلل">−</button><span class="qv">0</span><button class="qbtn" type="button" data-step="1" aria-label="زود">+</button></span></div><div class="orderbar"><div class="ordertotal"><span data-ar="المجموع" data-en="Total">المجموع</span><b id="ordTotal">0 جنيه</b></div><button class="btn btn-wa" id="orderBtn" type="button" disabled data-ar="ابعت الطلب على واتساب" data-en="Send the order on WhatsApp">ابعت الطلب على واتساب</button></div><p class="hint" data-ar="مفيش دفع على الصفحة. الطلب بيروح واتساب، والمطعم بيرد يأكد ويقولك ميعاد التوصيل." data-en="No payment on the page. The order goes to WhatsApp and the restaurant replies to confirm and give you a delivery time.">مفيش دفع على الصفحة. الطلب بيروح واتساب، والمطعم بيرد يأكد ويقولك ميعاد التوصيل.</p><div class="qrbox"><svg id="qrCode" viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" aria-label="QR code that opens this menu"><rect width="37" height="37" fill="#fff"/><path id="qrPath" fill="#2a1a12" d=""/></svg><p data-ar="الكود ده بيودّي على نفس المنيو. اطبعه وحطه على الترابيزة أو على الكاشير، والعميل يفتح المنيو من موبايله." data-en="This code opens the same menu. Print it and put it on the table or the counter, and the customer opens the menu on their phone.">الكود ده بيودّي على نفس المنيو. اطبعه وحطه على الترابيزة أو على الكاشير، والعميل يفتح المنيو من موبايله.</p></div></div></div></section><script id="qrdata" type="text/plain">1111111001111000101101101010001111111
+1000001011001110110101101010001000001
+1011101011101111000111100010001011101
+1011101010100101110111001100101011101
+1011101000011100101100010000101011101
+1000001001101101001011101010101000001
+1111111010101010101010101010101111111
+0000000010110001000110010010000000000
+1000001010010010001110110111111001110
+0000000110010010000011110001000110110
+0101011011111100001011001011111100111
+1101000100010001100000110011110001001
+1000101101110100000110001000101101001
+1001100000000111110111111001100101010
+1001001011111111110011000101010111011
+1000100000111100011010101000111101100
+1000011100011110100100111110011010101
+0101110000100100001010110011010100110
+1000101011001001001011010101011000101
+1100010011110100001110001001011001001
+0011111001010111010100100111011010100
+0100010110000011101100110011000010100
+1001101101011001101001100011101111011
+1100010110011001000110011001101111011
+1000101100000011111010011000001000001
+1111000110000100100001010001100101000
+1011111101111010001001001101111101011
+1010110111111011000010111010001101101
+1001101000011010010000100111111111100
+0000000011100011111101111000100010000
+1111111000011111000111011110101010001
+1000001001101010011100111011100010010
+1011101000001000100000100111111110111
+1011101001000000101010110101111001101
+1011101001111101111001100110100000011
+1000001000111010001010100010110010001
+1111111010110001100010010000111101001</script><section><div class="wrap">
 <h2 data-ar="ليه الناس بترجع تاني" data-en="Why people come back">ليه الناس بترجع تاني</h2>
 <p class="sub" data-ar="مش بنطبخ على نار عالية وخلاص، بنطبخ كل يوم من الأول." data-en="We do not batch-cook. Everything is made from scratch, every day.">مش بنطبخ على نار عالية وخلاص، بنطبخ كل يوم من الأول.</p>
 <div class="grid g3">
@@ -243,5 +299,70 @@ footer a{color:#fff}
   onScroll();
 })();
 </script>
-</body>
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.oitem'));
+  var totalEl=document.getElementById('ordTotal');
+  var btn=document.getElementById('orderBtn');
+  var qrEl=document.getElementById('qrdata');
+  var qrPath=document.getElementById('qrPath');
+  if(qrEl&&qrPath){
+    var rows=qrEl.textContent.trim().split('
+');
+    var n=rows.length, ok=n>10;
+    for(var y=0;y<n;y++){ if(rows[y].length!==n){ ok=false; } }
+    if(ok){
+      var d='';
+      for(var y2=0;y2<n;y2++){ for(var x=0;x<n;x++){ if(rows[y2].charAt(x)==='1'){ d+='M'+x+' '+y2+'h1v1h-1z'; } } }
+      qrPath.setAttribute('d',d);
+      document.getElementById('qrCode').setAttribute('viewBox','0 0 '+n+' '+n);
+    }
+  }
+  if(!items.length||!totalEl||!btn){ return; }
+  function lang(){ return document.documentElement.lang==='en'?'en':'ar'; }
+  function unit(){ return lang()==='en'?'EGP':'جنيه'; }
+  function qty(it){ return parseInt(it.getAttribute('data-qty')||'0',10); }
+  function render(){
+    var sum=0;
+    items.forEach(function(it){
+      var q=qty(it);
+      sum+=q*parseFloat(it.getAttribute('data-price'));
+      it.querySelector('.qv').textContent=String(q);
+      it.querySelector('.qbtn[data-step="-1"]').disabled=(q===0);
+    });
+    totalEl.textContent=sum+' '+unit();
+    btn.disabled=(sum===0);
+  }
+  items.forEach(function(it){
+    [].forEach.call(it.querySelectorAll('.qbtn'),function(b){
+      b.addEventListener('click',function(){
+        var step=parseInt(b.getAttribute('data-step'),10);
+        var q=Math.max(0,Math.min(20,qty(it)+step));
+        it.setAttribute('data-qty',String(q));
+        render();
+      });
+    });
+  });
+  btn.addEventListener('click',function(){
+    var lines=[],sum=0;
+    items.forEach(function(it){
+      var q=qty(it); if(!q){ return; }
+      var name=it.getAttribute('data-name-'+lang());
+      var p=parseFloat(it.getAttribute('data-price'));
+      sum+=q*p;
+      lines.push(q+' × '+name+' = '+(q*p)+' '+unit());
+    });
+    if(!lines.length){ return; }
+    var msg=(lang()==='en')
+      ?['Order from Olive Restaurant'].concat(lines).concat(['Total: '+sum+' EGP'])
+      :['طلب من مطعم الزيتون'].concat(lines).concat(['المجموع: '+sum+' '+unit()]);
+    var u='https://wa.me/201000000000?text='+encodeURIComponent(msg.join('
+'));
+    window.__lastOrderUrl=u;
+    window.open(u,'_blank','noopener');
+  });
+  document.getElementById('langBtn').addEventListener('click',function(){ setTimeout(render,0); });
+  render();
+})();
+</script></body>
 </html>
